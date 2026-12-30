@@ -1,6 +1,6 @@
 {
-  "revision": "6cb671bb76c31f4c809e8ee6",
-  "generated_at": "2026-10-28",
+  "revision": "69fb03969c71576510666a1a",
+  "generated_at": "2026-12-30",
   "files": [
     {
       "path": "AI前沿资讯/回溯特刊_近两月AI新项目榜_2026-08-19至10-19.md",
@@ -51,6 +51,151 @@
       "path": "AI前沿资讯/日报/2026-10-28-AI日报.md",
       "sha256": "f6905c7aa24c99ce5516ef82700045856cccc15632791c579736a9001317ce3a",
       "size": 5287
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-10-29-AI日报.md",
+      "sha256": "cdc97e297c00c2bfdf95c609497304c2786b023bbb626f28f35d5d1cd0dbe468",
+      "size": 4249
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-10-30-AI日报.md",
+      "sha256": "20fa616f5452ab6f853b929ecbedc87d525bfc7411fddc8ac7227436c62ab0fe",
+      "size": 4832
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-03-AI日报.md",
+      "sha256": "48ef6ebb8388895790f3cc97ac3af61c64c597e2e65491b212c059c864b2e756",
+      "size": 4837
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-05-AI日报.md",
+      "sha256": "94fb194abaaf100393e06bca973822e439e9727d14c8ee4e0233312acffb529e",
+      "size": 4869
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-06-AI日报.md",
+      "sha256": "c4ae43a16af54d93428e0249280a8cef596621b638cc95b45fce72783641eb1f",
+      "size": 4949
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-09-AI日报.md",
+      "sha256": "30dfe623133fd3dd672ca6f7b0cb61dfbf911f185e866f99db1959b02a0d45c2",
+      "size": 4368
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-11-AI日报.md",
+      "sha256": "b6a3435684e1fb6ba5f9c3280e354500542eb5d97b7db56c211625770158ca32",
+      "size": 4499
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-12-AI日报.md",
+      "sha256": "62efc6ea4c836d1a58eafb778c538cbf84e9d92be2168579ae6f0fcacccc5e9c",
+      "size": 4533
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-13-AI日报.md",
+      "sha256": "29cb3800ff0d8ddf63b5d88d2d266bbfae14e096b9518437dfb5a78351d0ab56",
+      "size": 4447
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-15-AI日报.md",
+      "sha256": "6329516a137702b0aac530d203f73b14f10863f35689af2041be16408203b3b2",
+      "size": 4627
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-16-AI日报.md",
+      "sha256": "baad9255c2e01ec51c2c4f883729bf78f596335c57116e2b853703404a9930de",
+      "size": 4289
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-17-AI日报.md",
+      "sha256": "75eb3186d57929a948db514dfd6689cfe80cd263db5088d833709ceadac0626b",
+      "size": 4461
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-18-AI日报.md",
+      "sha256": "4e64624321c7aafe04c1897696504d97cf525dc6bd61075da2e1ef7e17e4277f",
+      "size": 4315
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-20-AI日报.md",
+      "sha256": "e675994b3fb1def465803600bed2d11e47ff3239b8e6fd49e68c1113642bb1f5",
+      "size": 6567
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-23-AI日报.md",
+      "sha256": "c6ede9a7ca1ea0af8ca076ab900c81022f487bdcea26c2ee72792b9a9168ed86",
+      "size": 7850
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-24-AI日报.md",
+      "sha256": "d9f35d90cd7b84a2bf631b2d50535f2ab33120d5204bcb9f264a4209128510bd",
+      "size": 10974
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-25-AI日报.md",
+      "sha256": "fe45092bc246a19c6d62c865931fbd5cc787a8a3d179575c332bb83256ce3756",
+      "size": 12948
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-26-AI日报.md",
+      "sha256": "14645c6c2ba248ec3d799f49372258143bdc626a30d4a3cc63bd43c06390bda8",
+      "size": 9636
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-27-AI日报.md",
+      "sha256": "4b78df78e7b832a7fc3da26cbed7fad7892428f76f10b473925723270afafce3",
+      "size": 5416
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-11-30-AI日报.md",
+      "sha256": "f4c7b1fc78625f3c03f4f8bb1ec19e9cb2a050ea7d0bdc115d10c6d3b08ae81b",
+      "size": 6955
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-01-AI日报.md",
+      "sha256": "dcd91d6ea2f0fc159c11dcc9ef986795b41165e24178ba59c1e8fd75a3219e45",
+      "size": 8514
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-02-AI日报.md",
+      "sha256": "96fe420cebafcff4556518ad76cbedccde6d53a19d61bcca739e4c4ff68ba709",
+      "size": 8215
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-08-AI日报.md",
+      "sha256": "8288194d9b43e3fb73b53136ed19fe33d67524c7fcfba500adf08ae144877281",
+      "size": 8200
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-14-AI日报.md",
+      "sha256": "57865b2a363a578e213c778a3c39eed769f9f7bbe4c0e52f1f16192392d4869d",
+      "size": 7941
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-17-AI日报.md",
+      "sha256": "aa32918dc232a7140604f26a18fb0f9266b6f8030b8178dfa293de03bebc7480",
+      "size": 8230
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-23-AI日报.md",
+      "sha256": "f9debdc84fe26ede58b71f8e9b8bbeb9acf3f8ee191d64dc9358e72d001c2bb0",
+      "size": 8595
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-24-AI日报.md",
+      "sha256": "206949b300d11c4bc47c41a653c4b883d15c7091fad2f9824d37b0e8bb7e5f85",
+      "size": 6211
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-25-AI日报.md",
+      "sha256": "3610f99500cf2865b7b004aec6e4e3465e9fb9f830c383cdf526fca651e5a5f0",
+      "size": 5848
+    },
+    {
+      "path": "AI前沿资讯/日报/2026-12-30-AI日报.md",
+      "sha256": "d759fc17a6fd30855b2a51c69caa16e11ad8427418190fe13fd2dceef23dda41",
+      "size": 7178
     },
     {
       "path": "GitHub项目分析/GitHub热点周报_2026-W43.html",
@@ -593,9 +738,319 @@
       "size": 19016
     },
     {
+      "path": "GitHub项目分析/GitHub热点日报_2026-10-29.html",
+      "sha256": "4b697230710d43a250140eb98f9a0112b57e8fa984b9e775f102c26d078646c0",
+      "size": 18833
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-10-30.html",
+      "sha256": "67bc7ccac225bfe296f4f73b93f3a30123edd73ebe2a37afa140a931c702b846",
+      "size": 19308
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-10-31.html",
+      "sha256": "1893b058726a4fca42ee548bf5eb254b7610f61ff7764ac96699d5e0034ddb62",
+      "size": 16166
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-01.html",
+      "sha256": "60d3a07ec97192c66d3b9a8f0e21deb9ce1d961d8e48c3c3caf025f5c3d8619d",
+      "size": 16240
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-02.html",
+      "sha256": "c22289ccbbbebc59843d0c9bb1805000c0ee6454021a93a5e0af41ba0c924bb2",
+      "size": 16643
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-03.html",
+      "sha256": "00368344d96217b03015bcff8bc35a77011c70f94c1a3f8fd655f7e729385e89",
+      "size": 16083
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-04.html",
+      "sha256": "3b993132477f1a366cf378c2f2a95e52a674498d6c48f82fed32ed521a232c95",
+      "size": 15966
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-05.html",
+      "sha256": "b3455b89ce69f9c1691fd3830796f5820f48d44638b024324a1337651235d23a",
+      "size": 19301
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-06.html",
+      "sha256": "f0c4c00bbce28c101dc89d4a7aed8e32556af4b733c6acde0b3dfa8266e46f31",
+      "size": 18948
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-07.html",
+      "sha256": "b9d217f890ba49564a78dbb30b5d07b4fed410f16ffe3c058910b9d99c2e14ea",
+      "size": 15152
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-08.html",
+      "sha256": "1e34f6e95f1db619369d0534cda71b9ce48a66a903349fe80524b36cabe7c65b",
+      "size": 15408
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-09.html",
+      "sha256": "9554ff63ab6821bcef96f9c40f920f747a1ca55ab5ebe87e9a243585660331f1",
+      "size": 18234
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-10.html",
+      "sha256": "ffe41e82386458c341f26f910420d274ca2381edb7561304bc4be4901b4ea200",
+      "size": 16016
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-11.html",
+      "sha256": "3110f6a5ff819904d063f569fa1f28048c45a4f4c996dac1aa067b708a78cf06",
+      "size": 18389
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-12.html",
+      "sha256": "1368e4e6722885aad3ce1bbaad943ae77166fbf7e7755346c8b24af90a4dcc8b",
+      "size": 18581
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-13.html",
+      "sha256": "d12c5afb933e75f78d6a6235df1babe449632f8d029c92eff46a0df427884fe4",
+      "size": 18311
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-14.html",
+      "sha256": "f60f90d2a3846ebdf567ba78949c2da0a7f7e285b23624006fda49d2be3f625f",
+      "size": 16373
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-15.html",
+      "sha256": "fe1e71ae640188985d68358ca6052eb74250b719d7942470fcbf1e6534069dc8",
+      "size": 18891
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-16.html",
+      "sha256": "d661f450bf4ded86e2ebfb79b720168cf51651a75fb64c89b453457f133788f8",
+      "size": 18712
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-17.html",
+      "sha256": "1352bc57adb76deee2bd71f24bd5c990800576dfbe37310b97159d62721a6684",
+      "size": 18664
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-18.html",
+      "sha256": "619eed435f4267d3c10cb59ed01ccba3aacf2608238662ff434e38a30addc7ac",
+      "size": 17655
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-19.html",
+      "sha256": "b335163df4ea0adbd0007d1078e4cec3449886985a43ff37a5a251792e4112e5",
+      "size": 16058
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-20.html",
+      "sha256": "92a064c50b95c4e6257224336a4b6f75a362b27264e17a23df7592e10834599d",
+      "size": 20174
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-21.html",
+      "sha256": "666b40eb16205a395297512d30962a6842d38c53b802a4fc3c5e0f0305fe147c",
+      "size": 16022
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-22.html",
+      "sha256": "29154904f20f62ba023aaa746be3fdc42c3da7a4d21fafafad92845d05a5dc11",
+      "size": 16018
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-23.html",
+      "sha256": "f02771aa77161d9b8a761f14d7792bcbb58c8d96b875037e6e5492e5854f691f",
+      "size": 19931
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-24.html",
+      "sha256": "2892ebcb820686fa2d88e4432cd3128dfa7dae42a73d33b75f92e45a170d962e",
+      "size": 20309
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-25.html",
+      "sha256": "e53227710a7c85a394a5b849538718f0a86ba51b663646ba64a87df7f03aa9e8",
+      "size": 19839
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-26.html",
+      "sha256": "8f37f53d1b489ce8e397355c7336370274252cf0ed4b9078c72d6aff7f885856",
+      "size": 20321
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-27.html",
+      "sha256": "e7ab67e3381beea4a5aff721466143a41d66c4bb60d9c8123c8af75db35c3498",
+      "size": 17698
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-28.html",
+      "sha256": "8933aa4b76882d44f303fdaf16b3440ef5945ae88c5fdd2d7d2193bf50f8d15f",
+      "size": 16014
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-29.html",
+      "sha256": "9cc2e9f340881138f53cedc550f3e032100d78a554efcccf6dc45b81f7bb18b2",
+      "size": 16010
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-11-30.html",
+      "sha256": "fe470dfc1e152826f9fb24ddd88e417c48a7f545247ea5956f2e3ce9379313ab",
+      "size": 19008
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-01.html",
+      "sha256": "6c7a2a7a2542b357c13de2c11d02ec8a13a75e1e3e742ed3722be0dfd0b047d3",
+      "size": 17635
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-02.html",
+      "sha256": "bb5f718f79cd779a60819984afa75f5b04aa0b32b2f7fd217f9eb25e10b90f95",
+      "size": 17726
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-03.html",
+      "sha256": "2eac61780c1037a4a01de1fdbd6aeafd5c33dbbe49cfc47e20f1a4759eae3642",
+      "size": 16121
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-04.html",
+      "sha256": "1de4e9e146c2173a90d440c5df88c61f60476b29f3e9b93baf06ff05088e41df",
+      "size": 16117
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-05.html",
+      "sha256": "224107ac6959e723a8da00dae8a3a12b34d6199d745679928402b50426d3a4d6",
+      "size": 16825
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-06.html",
+      "sha256": "a80ef031c2a85ca6cfa7a5d7673b98a538c08494d732384fac859c6116f94e05",
+      "size": 16405
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-07.html",
+      "sha256": "d41dcc9656b0330b1a7f1fa930d09a430a1fc36598678aa3eb6d437024fd0116",
+      "size": 16756
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-08.html",
+      "sha256": "8a13ae6106273b5cb966e5db7f3eaa228d42724e2c74b5aff6cc378047b44875",
+      "size": 18128
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-09.html",
+      "sha256": "98ab3553c0aa804d5f7391151fbd1d4bcab7e12ff8406a465bf1140eb09c8bc1",
+      "size": 15800
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-10.html",
+      "sha256": "de8e02ca2f84a907c333cfd8a362287cccc624205cf2627b68ab16c44f77f442",
+      "size": 16398
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-11.html",
+      "sha256": "fe9904f139faa9678a24e7d85b66204b833b4d0bc219c98e50429da718934780",
+      "size": 16364
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-12.html",
+      "sha256": "0fa8aaae362da069f6d03f6e1057f40863fca69e71aa5e98891443fecc1dea20",
+      "size": 16668
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-13.html",
+      "sha256": "f2502bc3feb76237328e1712715e88b9bad7f5bdd48b97777056bee59351dbdb",
+      "size": 16490
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-14.html",
+      "sha256": "f333689afd7936179b31d84e61c16383af31aeb307bb6f13a7a52db88703edb3",
+      "size": 17862
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-15.html",
+      "sha256": "467dbe12ea943aa2bd829e7d83c59818a48d63de345072c26a7385bbcb72e555",
+      "size": 16418
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-16.html",
+      "sha256": "1666b5f5d9ba42d85915389f8dd97ec68a89c73f691c67bf815f8061b50acdea",
+      "size": 16637
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-17.html",
+      "sha256": "642ebe58121b2c1b551926d33c267209d9eeed9c21ad5569c500f62193024d3c",
+      "size": 15971
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-18.html",
+      "sha256": "5596521232054c6a07bdef76a13c1082c60fa684d43ab14b352a1f2b79ff75ff",
+      "size": 16312
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-19.html",
+      "sha256": "c71e38d5f574d9cc9e2c6d846bed1f4a7a16ab6e0d7bce38d5a45a475ee43b5d",
+      "size": 16059
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-20.html",
+      "sha256": "57d7480c36587025d7464ab2183c06a6ca2b1811a397e0f54ba4076bb797ff64",
+      "size": 16616
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-21.html",
+      "sha256": "3d9c17def691b18a1fa50e758f9c2032286075612b428b9fa19fe0199045e190",
+      "size": 16618
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-22.html",
+      "sha256": "ccb88c505530d2c9978fa3905d1a8d2981454380ad00e6216ad0c03052b90b87",
+      "size": 16074
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-23.html",
+      "sha256": "700f86fe8b320eff5b9ee130899ec8a6f050aac77846eb15cf9248f67e799763",
+      "size": 17520
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-24.html",
+      "sha256": "c215ea97a11088cdce48661b83033326623f4ad0baba2858377cf39dabefcc16",
+      "size": 16252
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-25.html",
+      "sha256": "590e6177be2c88e45e61e54011129088992382a5d8f2ce1def00d801d12dee92",
+      "size": 17505
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-26.html",
+      "sha256": "3cae898be224b0d7670c7248f8d1374e4c4c9d5308be4ea5d4f96dbcf9415b5a",
+      "size": 16554
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-27.html",
+      "sha256": "5cd0d1374d86a9eb61ad7455993b8c5e85c7f9896e74ee46187019943c9b3305",
+      "size": 16284
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-28.html",
+      "sha256": "b2a8c410b1d535ec32f131ed2167a349ba56c144778219b58ff1825b86f87cc8",
+      "size": 16278
+    },
+    {
+      "path": "GitHub项目分析/GitHub热点日报_2026-12-30.html",
+      "sha256": "36574e4a64ea31a113b3037e9835472c8dfb67a69012fb010a2a9c718401aec1",
+      "size": 18386
+    },
+    {
       "path": "GitHub项目分析/GitHub热点杂志.html",
-      "sha256": "a3bf09a3aa54fae4868cf73c98649df6695eea7cf3285ad31024a7313f91a9d7",
-      "size": 1341906
+      "sha256": "1c8d8a64dc4a45e298a46b1152e2f707e269a11a6640201294fbc0d8d36c719d",
+      "size": 2149066
     },
     {
       "path": "GitHub项目分析/历史前身_Markdown/2026-06-22-github-daily.md",
@@ -634,8 +1089,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/AI编程设计/pbakaus-impeccable.md",
-      "sha256": "fd58996acd0158e6ba5881342615eb66ee40c56922d94adf7856fd34c269d57a",
-      "size": 2487
+      "sha256": "952c5cbb0cef7d8ca750c21ccff0315b610502e5b7aae6a57e02a5f6460c3153",
+      "size": 2681
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/AI聊天界面/danny-avila-LibreChat.md",
@@ -649,8 +1104,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/AI视频生成/harry0703-MoneyPrinterTurbo.md",
-      "sha256": "acfd7628c3e51cd5585ff8e4779738429c21f9496f01cc454987d0e832ca4aa6",
-      "size": 2390
+      "sha256": "6af3b848e7bbca5358758b6d4698576cb02d4641b783c12dcca0546591cd4748",
+      "size": 2427
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/AI记忆平台/topoteretes-cognee.md",
@@ -659,13 +1114,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent协作平台/block-buzz.md",
-      "sha256": "ab9416e932e81f8322f55445bcae65ab3ed41f8811f457297149ccad5524b6c4",
-      "size": 1750
+      "sha256": "3607df7e4f8a3681e507450396a9a49e439633ed6fc147251a5cf5d73cd51550",
+      "size": 1784
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent基础设施/HKUDS-CLI-Anything.md",
-      "sha256": "007bf5637bacd31e59fa37f6d07286501a5735df106f35682cb443f32fdcb267",
-      "size": 2649
+      "sha256": "59dcce8aecc9ee3c5b28ed6ad4f5747819097a2f3928d56d9976c7aedc3ddbf2",
+      "size": 3230
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent基础设施/headroomlabs-ai-headroom.md",
@@ -679,8 +1134,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent工具/Panniantong-Agent-Reach.md",
-      "sha256": "2a273dd747820316eddc9b78346460c77112b0772450874d55d63e1d8d1e457e",
-      "size": 2339
+      "sha256": "fc44f04f0d1f04c29bd62994507030b4d366484cc4d8daa822db150e0e1ddf83",
+      "size": 2419
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Agent工具/google-elephant-goldfish-model.md",
+      "sha256": "4659c969be927cd66d25fc3c967ee80fa7cc40731829c461fbcdec7c253dd9c0",
+      "size": 913
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent平台/Significant-Gravitas-AutoGPT.md",
@@ -701,6 +1161,11 @@
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent应用/melgarafael-DeskcommCRM.md",
       "sha256": "8362a6f8e0934796c8ba620f4daedb8376f707b69c64c7847aed895e12a4ded9",
       "size": 1610
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Agent应用/n8n-io-nod.md",
+      "sha256": "388406ef9266def851e74a302c1dc0f0d97db5262ec51b73bf6fff74761563da",
+      "size": 2504
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent应用/santifer-career-ops.md",
@@ -734,13 +1199,18 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent框架/google-labs-code-stitch-skills.md",
-      "sha256": "0ee45a5ff84481b2b1254f1808382fdb023e07e2c23ee453ec2e6b7c35b31a85",
-      "size": 1613
+      "sha256": "8bb5918497f92822026e5e727c9bd1142d0a885b57168b44fb1f35db8af7a886",
+      "size": 1836
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent框架/makecindy-cindy.md",
-      "sha256": "c5f43f56deb1fc77ca84eabda409f4dfd01c71f9c8d0e8e0e181d273185acaa5",
-      "size": 1155
+      "sha256": "95a9af902be094e735ccb505dca53127eb8e311712736533747589b25f38575d",
+      "size": 1188
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Agent框架/milind-soni-OpenMausBot.md",
+      "sha256": "c6322351c13848d8721ed05017bebc236fb0de565a24b48e348b2bf5c0ae299c",
+      "size": 1254
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent框架/strands-agents-harness-sdk.md",
@@ -758,9 +1228,14 @@
       "size": 2165
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Agent记忆/ranxianglei-billion-context.md",
+      "sha256": "f734e8102abec39f13864d6af798a8fc77e46188004cd8dc0da1954eeb95625c",
+      "size": 1003
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent记忆/thedotmack-claude-mem.md",
-      "sha256": "88d53690a968541b74b0ac03b6eeed794e3606dd4741206c8b3674a9182336a9",
-      "size": 2168
+      "sha256": "1a2068994d198cabd001655564102d08f5daaec4c67a08ed390e79aceb4828f4",
+      "size": 2488
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Agent记忆/vectorize-io-hindsight.md",
@@ -794,8 +1269,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/ChromeDevTools-chrome-devtools-mcp.md",
-      "sha256": "c9398fb4c329ea77ce36d30b5d05eb5bdd084b2490c9f54338c6a6398a817367",
-      "size": 916
+      "sha256": "1d45d2f06a5ac36138e6c96a1bfb26ceb34e4cffbc6fde7ff06168fbd2bd9fb9",
+      "size": 1174
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Computer-Use/trycua-cua.md",
@@ -803,14 +1278,29 @@
       "size": 2404
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Computer-Use/vercel-labs-agent-browser.md",
+      "sha256": "ea1a390be4ee51eba44541304c035bbcc7a8d37037e6b74990c5567e1818cc54",
+      "size": 1203
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Fission-AI-OpenSpec.md",
       "sha256": "087393168be82f33673e0176747ce058b4e640412b3bb34eaa36ea1030a415a2",
       "size": 888
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Gamer92000-echo-dot-assist.md",
+      "sha256": "c0e47367483a1a1d95b321fd91e5e4b3aeb42199d65d78f85a4968fd095cc5d4",
+      "size": 933
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Gitlawb-openclaude.md",
       "sha256": "32055903961167b199e31d838c822d9148804919e8c5b2b1bafaf5a91d16f966",
       "size": 864
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/HiveForensics-AI-knolo-core.md",
+      "sha256": "0e9d0cc62f25d45915860e8bc335579b75ac93e35b8a97f3515a5337033e3b79",
+      "size": 974
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Imbad0202-academic-research-skills.md",
@@ -824,8 +1314,18 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/LLM应用/openai-plugins.md",
-      "sha256": "95d60af66ac6c1cdb10953796668902a9c624384172ee90927dd5c4859aec23a",
-      "size": 1432
+      "sha256": "1b0651ee63535741c846763ab67768807af3bb8eb595c30a1f9d56c1ca7a44af",
+      "size": 1547
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/LLM推理/ashhart-TensorFold.md",
+      "sha256": "29dac141aecb2b471b1f0b85b5d6a256f236760feb3726d6d186cc844a9c8e7b",
+      "size": 924
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/LLM推理/ggml-org-ggml.md",
+      "sha256": "fc939efb7f4cabb8f4fcf9e2d5f02a858eb94c4e4cb238d1954200accab656f1",
+      "size": 933
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/LLM推理优化/MoonshotAI-FlashKDA.md",
@@ -844,13 +1344,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/LLM推理框架/JustVugg-colibri.md",
-      "sha256": "555dff6f34adc28f33a9093269739d0d516ae9c156767beffd106b346870bb7b",
-      "size": 2449
+      "sha256": "fab799ed2c889cf76f442dadd6c9a921d2ba3737f16fc43ef09ec8bc8fc5bd0d",
+      "size": 2557
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/LLM推理框架/jundot-omlx.md",
-      "sha256": "61e2ab116dea5b9b8ee7c163110cb09fffb399fb9e1e901da79a00684ffd1b7b",
-      "size": 2186
+      "sha256": "b740e0959eb30924f32bb666c5dcf7b770f0a08e0c094b29a40765b00cc21af6",
+      "size": 2293
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/LLM推理框架/kvcache-ai-ktransformers.md",
@@ -859,8 +1359,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/LLM推理框架/vllm-project-vllm.md",
-      "sha256": "ec6a2c59443172245371c9111d4f960786c28885fb04d1e848c8c3b3aae90b25",
-      "size": 948
+      "sha256": "8aaa5fe03872fbe56a049aefab2404f386af9a58389523c564a268390fa4acae",
+      "size": 980
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/MadsLorentzen-ai-job-search.md",
@@ -868,14 +1368,44 @@
       "size": 1244
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/MervinPraison-PraisonAI.md",
+      "sha256": "4d0d2ea9fa73d74cb8fbd557c5ec6d731499b91479ab86cb910a0f936d350a62",
+      "size": 983
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/MiniMax-AI-minimax-code.md",
+      "sha256": "5559267fde35478b8b72d9ab3a6094b327a453abd1cf86b252bbcca7c2686532",
+      "size": 943
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/NVIDIA-NOCA.md",
+      "sha256": "4cf93cda2fff4252df7982f88ba698cabab4db8ce2915164d8dc88fb9cb7f7f8",
+      "size": 1826
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/NVIDIA-physicsnemo.md",
+      "sha256": "e913edb4f04765cb8f975829f645980c33e67738d85e8dbefe474809e04bab55",
+      "size": 896
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Niko1221-Strata.md",
+      "sha256": "4860adb241d502b1871f6342d8576d9d652cf45cacddad0318f1c193acc220d9",
+      "size": 1176
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/NousResearch-hermes-agent.md",
-      "sha256": "d095b1825d17871bb4b6b260f9a045b845823607031a95a87acc1327e86d3b13",
-      "size": 1020
+      "sha256": "0c5ef4aa9140079ac4930169e4aeeb2cbfc365b41e1a17d54c48cf57b7e5daad",
+      "size": 1207
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/PurpleDoubleD-locally-uncensored.md",
+      "sha256": "41b9316f4c4d6afd695752f5a823b1e7256327bb300d94dbd57ebe43ca22500d",
+      "size": 1034
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/RAG框架/infiniflow-ragflow.md",
-      "sha256": "b35daae09f0cffed00ce445c2aadd33823ca537ed2a93df5630863d3c1b74bbe",
-      "size": 1851
+      "sha256": "6c6edaaa8b0e4aa30da9c9ff7887076a75e627e9b346d692b45f929f21522c89",
+      "size": 1887
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/RAG框架/vitali87-code-graph-rag.md",
@@ -889,8 +1419,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/TauricResearch-TradingAgents.md",
-      "sha256": "2894a6ddebb3779d0ed0bad7bd33e142affa9f4e78ab0000277005090f63785b",
-      "size": 1050
+      "sha256": "b51ffce395598de7ddf8779e3babe305fb797300096a9825a2bbc642329d6128",
+      "size": 1086
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/Tencent-WeKnora.md",
@@ -908,6 +1438,16 @@
       "size": 1065
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Thysrael-Horizon.md",
+      "sha256": "a47de269d2e84ec69248f1ab6125ea280bb56cf7cdeb6d361bf0f39d07db70f1",
+      "size": 1054
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/Usagi-org-ai-goofish-monitor.md",
+      "sha256": "733c4c9a060f812c29751e9081b55c122d23b6428d15c57961e23ce072343fba",
+      "size": 1213
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/abhigyanpatwari-GitNexus.md",
       "sha256": "cb30ab4a18c89ef857812342d7041a2581bfe36c20c78e195b285a9e83e5f2b9",
       "size": 1207
@@ -916,6 +1456,11 @@
       "path": "GitHub项目分析/项目分类库/AI机器学习/andrewyng-aisuite.md",
       "sha256": "b46f4af0297beabd2d89c7beafe4ade07afa7809467b74165d64d29688089bf8",
       "size": 1353
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/andrewyng-openworker.md",
+      "sha256": "c1859e47c52d6e2a6a2282b185d05c8faf83b56044870c89a48ab191b7f1cb8a",
+      "size": 1106
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/androoAGI-starnet.md",
@@ -933,9 +1478,24 @@
       "size": 1083
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/antirez-ds4.md",
+      "sha256": "e14a6aa432907c815f390977007d232a6477e53be7cb1fb0db5f1c985c11cd2f",
+      "size": 1001
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/backnotprop-plannotator.md",
+      "sha256": "db1ecf99a260808097376d4479ec7e05c73ed9a83e2fed39056a9d36471ccd9c",
+      "size": 1307
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/calesthio-OpenMontage.md",
       "sha256": "dc1d3300c86362f589a422aaae3fecd53096a99ea4ce90e92ba20f8c033b36dd",
       "size": 1049
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/ccch1mneyyy-dsh-Go.md",
+      "sha256": "2264e0636af27ab128de2ce6f3af8f59555e3703c240eda50845bcf1779535fa",
+      "size": 1026
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/cloudflare-cloudflare-os.md",
@@ -948,9 +1508,49 @@
       "size": 923
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/commaai-openpilot.md",
+      "sha256": "68f5bfe7cad3f54453772cfb358ef457b2905753620ad7e1898a5859a16a1558",
+      "size": 1063
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/dmlc-xgboost.md",
+      "sha256": "008bf290b63367c179e47f7af858ec254e2fae907c0612326336e543f59e6ff0",
+      "size": 1355
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/expo-skills.md",
+      "sha256": "026a4d1cab620873813c94370c2b1cae38ee1b28af44be68c9bf26000baa037a",
+      "size": 940
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/future-agi-future-agi.md",
+      "sha256": "29aace6d66ac64ed5d7e7360d343c2e8665260febe8c2bf3cf7b22b12e712a02",
+      "size": 884
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/garrytan-gbrain.md",
+      "sha256": "db29b2db43d5f9b68b4fee932934212d5e5aa6815a5147aec133628728119ae7",
+      "size": 867
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/ggml-org-llama.cpp.md",
+      "sha256": "1dfeb453096b5840a24f19bd82128c98f4020b7f313c490410f9ba4751aca6bf",
+      "size": 980
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/google-GNM.md",
+      "sha256": "34a278a42f1c2a21fd10bc65ea6e26d8539dfd4f7c16d5863179ada25199a233",
+      "size": 1103
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/google-research-paper-orchestra.md",
+      "sha256": "b46d4fa8efd58bc974c601d060e297afadf6196edcf707c509268c35a107ded3",
+      "size": 967
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/heygen-com-hyperframes.md",
-      "sha256": "7077387f7ef739a4277b0022dd7d6864266f0c1e6986f395bffd8b76e018e705",
-      "size": 1111
+      "sha256": "42e4b6f7b61f4291d1abe94e022b7bbe412cb6ab71be0e20efbe8d62062ed9fb",
+      "size": 1230
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/higgsfield-ai-higgsfield.md",
@@ -958,19 +1558,49 @@
       "size": 1042
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/hindsightai-hindsight.md",
+      "sha256": "65c825275876f37056f5d0757df0fce527e7814d109005c91e8557902e772ba5",
+      "size": 996
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/homeassistant-ai-ha-mcp.md",
+      "sha256": "7625679671f31ef1312423ab978753e842cbe45695c91149cc88d2bdd6ab5656",
+      "size": 1021
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/ifixai-ai-iFixAi.md",
       "sha256": "16722de9585ef8c841af04e1f0d747170fd43bdd1acfbcbee0047d788ee73167",
       "size": 1083
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/jesdga95-basalt.md",
+      "sha256": "783a4f2092879286249c92a8fbce5ce62e1605b3b82309f713391141519e21b5",
+      "size": 1066
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/jingyaogong-minimind.md",
-      "sha256": "e1f0fdfc81016d4e3ccce75f00b6b5c2f0cc5c34dee2320b2507d5d3e878454a",
-      "size": 948
+      "sha256": "95f2c181097434dd23c7a03c5508caa233f4f23a13f93bba3b569c26010e73dd",
+      "size": 1487
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/jo-inc-camofox-browser.md",
       "sha256": "a3c28c82dc6a1eb6b2a6a8597324a8cf3a7f950606186f9d57567e7bbb1d805c",
       "size": 1056
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/kornia-kornia.md",
+      "sha256": "a6660e80fbdb7ce981263f1c9df45391364ae8498ca2a469bbacbca70f6a36f3",
+      "size": 907
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/langbot-app-LangBot.md",
+      "sha256": "5f13adf1a38cebb55eed9dc5885d1dff3fa72943ffc64d43c17673a79bebe426",
+      "size": 1145
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/lightpanda-io-browser.md",
+      "sha256": "66b131995d520d2a7ff67f68e63ec37f89f365cc33cb2948088c8d42444db759",
+      "size": 904
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/magnitudedev-magnitude.md",
@@ -989,8 +1619,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/mksglu-context-mode.md",
-      "sha256": "6bb5840b644311c265ed0819dbc77bdeb87fe481bd541a12a21521f48e3c2d64",
-      "size": 1308
+      "sha256": "f844ab2b56d15c88d2b6b6d8b87bca2902fb6a396cebcab90597094ddad7101a",
+      "size": 1603
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/mlflow-mlflow.md",
+      "sha256": "6fb659f507a82f4df9ad6be7a2e977ace5fa6d349ea3a68335b027bdb338cdde",
+      "size": 1557
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/multica-ai-andrej-karpathy-skills.md",
@@ -1009,8 +1644,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/openai-skills.md",
-      "sha256": "1a9e0ee4970576a865e64b2472fb48c855c5ad1146d2c539a7fd850fb1b78f33",
-      "size": 861
+      "sha256": "443aa1fd99371fb65012b094eddea60cef74c858d1570fe658f394f89cd9ad2e",
+      "size": 895
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/openai-whisper.md",
+      "sha256": "30d411610a360879fc6e04f2900323fe7d50319cfde56b6a33d763053d36cfdd",
+      "size": 912
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/openclaw-openclaw.md",
@@ -1026,6 +1666,11 @@
       "path": "GitHub项目分析/项目分类库/AI机器学习/pytorch-pytorch.md",
       "sha256": "31771b8f10b3529b87a13f2c5aa5b88172e261b41fe42c7c15c30edab1c36ed1",
       "size": 945
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/spotify-portal-ai-plugins.md",
+      "sha256": "b25e3ff7f5a98a175778d68bd59ea636d25dd5bcbfb0210b0c6209e79880de7e",
+      "size": 831
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/storytold-artcraft.md",
@@ -1048,14 +1693,34 @@
       "size": 936
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/thisnick-agent-wechat.md",
+      "sha256": "3ef14d0fb506d2770fec6224c797e2ad1a334f0f24b51f01e84d92ee16f908f0",
+      "size": 1312
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/tradermonty-claude-trading-skills.md",
+      "sha256": "b41aa8ec9e61f00bef117b9e61694a8f673679c0b6a1135efac483de2ebc77a1",
+      "size": 1264
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/vastsa-PI-Desktop.md",
       "sha256": "32ab3ad900a28e11beedb47a6d11559570cc5dc95a8f24bddffc87e866f20396",
       "size": 971
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/vercel-labs-agent-desktop.md",
+      "sha256": "573213aa61d20079e112957a8c097dc127d224e280f4236eafc4848d02e284a5",
+      "size": 1447
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/vercel-labs-skills.md",
       "sha256": "637ac351ed2623efc1b6ab1d29d9d448a52a96e7aa4d3d25c57adf2ea1b7a39e",
       "size": 873
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/vllm-project-vllm-ascend.md",
+      "sha256": "aa60261127d6856d9abb563d643f11efe56bf7f2ab113c687f4f2a7c31489d2a",
+      "size": 1540
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/zhouxiaoka-autoclip.md",
@@ -1068,14 +1733,29 @@
       "size": 2619
     },
     {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/具身智能/google-deepmind-mujoco.md",
+      "sha256": "7d00cbd78f53d5447180c50adf8055a6f851e3cf937876558ed27830e7e4f394",
+      "size": 1078
+    },
+    {
       "path": "GitHub项目分析/项目分类库/AI机器学习/具身智能/pollen-robotics-microduck.md",
       "sha256": "1c93f53e8f9906fdecdc80fe8e803f55ad81fa6bd815b175d843641fcb6f29ed",
       "size": 1123
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/情报聚合/koala73-worldmonitor.md",
-      "sha256": "763d02294e108ce673a457bb5e82416ab071a58af327b227e5840b1fc68673a4",
-      "size": 1976
+      "sha256": "b235ac51c9d4847ef884f94c20386f21b4aa65ab89a8e00592e19207a1b7cb48",
+      "size": 2157
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/推理部署/magnitudedev-magnitude.md",
+      "sha256": "edfe6b4442449c84ac32db7bfd6b8b004769b45085538503eae1dca31f6746d8",
+      "size": 1301
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/推理部署/openvinotoolkit-openvino.md",
+      "sha256": "56ffe25e6107e454691a5a1fd1ad1e0eb08df4b84ec7160bc77afcc4d4795eae",
+      "size": 2855
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/提示词工程/freestylefly-awesome-gpt-image-2.md",
@@ -1084,8 +1764,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/教育AI/HKUDS-DeepTutor.md",
-      "sha256": "f35219658255207f8ec041b36b604c881efddd67be9f091c6de92ab366c9f8e5",
-      "size": 2231
+      "sha256": "ab3df9b956205f67516d79c98fc08db26b1ae766eb03a4de156025a83dfd94cb",
+      "size": 2391
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/模型优化/NVIDIA-Model-Optimizer.md",
@@ -1099,13 +1779,18 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/模型训练/unslothai-unsloth.md",
-      "sha256": "659f9d563196e6be0b943831916d0591ae7d6f9dcbbd5d10df0defc34b44dd2e",
-      "size": 2052
+      "sha256": "3a81018d64c26db1b26a7d7bef69fd106fe828c2142b74176d0ba28276e9dbd9",
+      "size": 2238
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/深度伪造/deepfakes-faceswap.md",
       "sha256": "bde3dc12eccb4246d2ccb56344064d0b75fc85a22f80943c33d2331492467c78",
       "size": 1929
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/AI机器学习/知识图谱/NVIDIA-auto-ontology.md",
+      "sha256": "d6f939f5ca5de3c4e059b23aaa5eeb4c4bbeb847d7582843a494f34df36cd2ba",
+      "size": 1155
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/知识图谱/semantica-agi-semantica.md",
@@ -1154,8 +1839,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/语音技术/debpalash-VoiceStudio.md",
-      "sha256": "a7ae64e8afc05d9f5207ce648a754a0f417390140ac28806b5ac92edafbfa3aa",
-      "size": 2737
+      "sha256": "f7fefefe75675c41875f425f31909b9510a055ff821d711053e4fa2bc74f0f09",
+      "size": 2777
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/语音技术/huggingface-speech-to-speech.md",
@@ -1189,13 +1874,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/边缘感知/ruvnet-RuView.md",
-      "sha256": "f5f0ee80dee27c5adb66ca2a4b40e2c3628abf04d369857098ffb18a7fae6fb8",
-      "size": 1893
+      "sha256": "894af9594e863bdca4b24db270ae352507f1455052148dad66471709b0140e6c",
+      "size": 1931
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/量化交易Agent/HKUDS-Vibe-Trading.md",
-      "sha256": "9d3cc4e6ace385a677f0321cff3ac1a526c15f00abe8f1469090eecb9aa698c8",
-      "size": 1908
+      "sha256": "502ae42cb2c567eefd4792fe556166c83f097c9d24f6019fed5e35327b657302",
+      "size": 1980
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/量化交易Agent/alsk1992-CloddsBot.md",
@@ -1209,13 +1894,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/金融基础模型/shiyu-coder-Kronos.md",
-      "sha256": "902fdca57fc85184a96be17f267f5011690b1ea6c55292cf3ebd340107c893d0",
-      "size": 1975
+      "sha256": "7464844fbb3de031f386159783275cadc8bf5c96a6cb860b74024a1ab6c3ce68",
+      "size": 2119
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/金融应用/ZhuLinsen-daily_stock_analysis.md",
-      "sha256": "97a59e4cc16ecf96d09488192e6bf11b0372814429e68bafc4ff92f93a45ad89",
-      "size": 2027
+      "sha256": "f1dcde98f4c2402117de60171d3b0c39cb2af58c4ae014f40b332c5a67d3e661",
+      "size": 2176
     },
     {
       "path": "GitHub项目分析/项目分类库/AI机器学习/音乐生成/multimodal-art-projection-YuE.md",
@@ -1224,8 +1909,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/_索引.md",
-      "sha256": "22bfda11fe9ef3b73f7297dea4f1211c102d9be582ffc84dd4b2343b992bb567",
-      "size": 48331
+      "sha256": "6c74d5f76aac36a070ddb1fa7bf7c6925c597c9931651676ba3d42e5502207d7",
+      "size": 65816
     },
     {
       "path": "GitHub项目分析/项目分类库/_索引_2026-07-27.md",
@@ -1243,9 +1928,19 @@
       "size": 1977
     },
     {
+      "path": "GitHub项目分析/项目分类库/前端-Web/Agent交互协议/ag-ui-protocol-ag-ui.md",
+      "sha256": "5662e307132b54576cf9d5ac33d56fb57ed29a23bf3149c71e17fbff10c649e3",
+      "size": 1164
+    },
+    {
       "path": "GitHub项目分析/项目分类库/前端-Web/CSS框架/tailwindlabs-tailwindcss.md",
       "sha256": "0eecf04d4f81e1e69fa812f953c507a76706b4f407f5bd6c66b58bb044e65b4c",
       "size": 1608
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/D4Vinci-Scrapling.md",
+      "sha256": "74cb3616fdbb0e70c40f0ddd43471452ab9c87046a028160318384c430904684",
+      "size": 1347
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/Effect-TS-effect.md",
@@ -1263,14 +1958,24 @@
       "size": 1540
     },
     {
+      "path": "GitHub项目分析/项目分类库/前端-Web/Leonxlnx-cinetic.md",
+      "sha256": "e18652170a0a8bcf9394ec1a11144ea6c6685ab021857c82cad3450ba05dd9ac",
+      "size": 1070
+    },
+    {
       "path": "GitHub项目分析/项目分类库/前端-Web/SEO工具/every-app-open-seo.md",
       "sha256": "36b8ece3ee531398dab100425ec9520e426c87805ab4254f00532fd483cc53f4",
       "size": 1335
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/Web框架/tokio-rs-topcoat.md",
-      "sha256": "46182a8b038352e8e4a86577a2b2505ce4aeaa06ea2d42911c6375cf5a037dfb",
-      "size": 1205
+      "sha256": "790752bba84163c06a247c98f7eb445e18a8bd3a9c742924ad9ef04c28f2c548",
+      "size": 1359
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/Web规范/GoogleChrome-modern-web-guidance-src.md",
+      "sha256": "4e26766f01d042f7401f3495b89b5b3a166cee5636fc308eee815f45a0e911ca",
+      "size": 1136
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/abi-screenshot-to-code.md",
@@ -1278,14 +1983,54 @@
       "size": 914
     },
     {
+      "path": "GitHub项目分析/项目分类库/前端-Web/angular-angular.md",
+      "sha256": "b550892da5f2931eed5afe39dd0846003932879b763fa5a32f80321943fb200a",
+      "size": 845
+    },
+    {
       "path": "GitHub项目分析/项目分类库/前端-Web/caddyserver-caddy.md",
       "sha256": "3458a8b05677f76f0928bd1936072894da72bcc13959304f21e08a2f129bee81",
       "size": 897
     },
     {
+      "path": "GitHub项目分析/项目分类库/前端-Web/electron-electron.md",
+      "sha256": "a68bddb68a9c7bccc508cbba636804c9a620ee5e13c2a2e7600201f7c868de8d",
+      "size": 1170
+    },
+    {
       "path": "GitHub项目分析/项目分类库/前端-Web/microsoft-TypeScript.md",
       "sha256": "08e48964f6ce0aa7d1ebf8678c1c1e85db02f12dc2138574bd5f07a4c73bd935",
       "size": 906
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/react-react.md",
+      "sha256": "fcfa7c9a42041e009e867ae5113190cca1036c5c546e0eea6c06c1274e371e77",
+      "size": 857
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/shinyobjectz-raea.md",
+      "sha256": "4a147239d4f06e29304518f0a877b9f51cbd1c91f69eaa6931f749013f7ae881",
+      "size": 1443
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/solidjs-solid.md",
+      "sha256": "01e502283827998c6a897065cf2757ec23de295f8f5ca1d3f4b3479e42ce50cd",
+      "size": 1129
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/sveltejs-svelte.md",
+      "sha256": "67fd063ca82effd12aebc2f89af67bbd082eb1300293d5e4fc8aebb46f5973a0",
+      "size": 872
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/thesysdev-openui.md",
+      "sha256": "7d7fafd47c802b1ba947ee08593d4f3f9851c226411a141fc4ecb4c557071655",
+      "size": 1184
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/twobirdsfly-Hentai-Park.md",
+      "sha256": "2cbcf1f0972b06fa6a59a98d308e88f1e6ca4a643c906a5fc66ed6af6f1093c6",
+      "size": 1950
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/unclecode-crawl4ai.md",
@@ -1314,8 +2059,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/办公文档组件/dream-num-univer.md",
-      "sha256": "56b02272284e8cabd06c18c8b7194ee821b0493aa66fecb9edc27a996a16a20a",
-      "size": 2234
+      "sha256": "aa15609fa52c4213af9db86966f53f359afc6c2c62d5b3c64b11776d09c8083b",
+      "size": 2463
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/建站CMS/CoreBunch-Instatic.md",
@@ -1354,8 +2099,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/设计系统/cathrynlavery-diagram-design.md",
-      "sha256": "59f297a4b3b5ad29089c66cbfb89111c5e50fe6bb98d64442287c2a9fff7934a",
-      "size": 2473
+      "sha256": "82f3bf4c89f25e27f4fd916e22a78c8060e8936598930ca63c32c4b48664e9fd",
+      "size": 3013
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/前端-Web/设计系统/meta-astryx.md",
+      "sha256": "b3ec3ca8002bdb8ca3939231fd2462a372f3ec30cfddb7fe12cf61cbb2f237d9",
+      "size": 1336
     },
     {
       "path": "GitHub项目分析/项目分类库/前端-Web/金融行情应用/Open-Dev-Society-OpenStock.md",
@@ -1366,6 +2116,11 @@
       "path": "GitHub项目分析/项目分类库/前端-Web/隐私前端/iv-org-invidious.md",
       "sha256": "fe9d18bfa6cd72b1b57f3cf68be800f2da14daa0f393c49696dc83ec3b636c54",
       "size": 1795
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/区块链-Web3/bitcoin-bitcoin.md",
+      "sha256": "206b32666090ad1a14f8c06fcba86be387b9845ec9a9725e77c94ac085c9fd12",
+      "size": 1184
     },
     {
       "path": "GitHub项目分析/项目分类库/后端-服务端/BaaS平台/supabase-supabase.md",
@@ -1388,6 +2143,21 @@
       "size": 897
     },
     {
+      "path": "GitHub项目分析/项目分类库/后端-服务端/apache-kafka.md",
+      "sha256": "ed5a15efcd13811dfcd137daad5b5b075cc9456e8cf7871f9429e03e09fd5986",
+      "size": 1184
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/后端-服务端/gofiber-fiber.md",
+      "sha256": "ffc2cd3f960a1076639c8cacff04af19ed44b0530a6d1a1505b3efc6d3f9a7a4",
+      "size": 881
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/后端-服务端/个人财务应用/we-promise-sure.md",
+      "sha256": "450597323a751986c91d3c3abb4c7889d8845f38e17332ff23a6e14136830b10",
+      "size": 1175
+    },
+    {
       "path": "GitHub项目分析/项目分类库/后端-服务端/产品分析平台/PostHog-posthog.md",
       "sha256": "65b2fc3a58335ba170074ac6e09ee43740c833147e7509211f15a2a4054d49d5",
       "size": 1525
@@ -1399,8 +2169,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/后端-服务端/协作平台/macro-inc-macro.md",
-      "sha256": "3ce255489e64a65e09c12b63f93be43db7565f199b163fc4862a9d41e3f90448",
-      "size": 2177
+      "sha256": "229ef6a1e6f0a07b8191ba3047767cd3fe5e0fd2b1a066640693495b5b586e4b",
+      "size": 2245
     },
     {
       "path": "GitHub项目分析/项目分类库/后端-服务端/即时通讯API/WhiskeySockets-Baileys.md",
@@ -1414,8 +2184,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/后端-服务端/运行时/nodejs-node.md",
-      "sha256": "15bf7541e86390d1ec74d3edccc2d993557c4fbbd35f80af9cb38af3d38d98d3",
-      "size": 1798
+      "sha256": "c9525a22ccf7ac847d053df54d6aba1d194c9ce7e07c72cf83a8d1f56d514048",
+      "size": 1871
     },
     {
       "path": "GitHub项目分析/项目分类库/后端-服务端/项目管理/usekaneo-kaneo.md",
@@ -1433,6 +2203,16 @@
       "size": 2280
     },
     {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/Docker管理/getarcaneapp-arcane.md",
+      "sha256": "ca843f851967bce979a60b2df77bd5c2bf833c23b88413df6562a86373bcd6b8",
+      "size": 928
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/GPU编排/dsx-ai-factory-nvke.md",
+      "sha256": "7b74c3a6afa1d6380bb1f5853b54d15e719d28a1ea39414af7cfb8010eebab11",
+      "size": 876
+    },
+    {
       "path": "GitHub项目分析/项目分类库/基础设施-DevOps/IT资产管理/grokability-snipe-it.md",
       "sha256": "b4ac2785b9c46ec4dba3b898dbeb17762f7f01eecd4584c22a562411540f1d2b",
       "size": 1892
@@ -1443,14 +2223,34 @@
       "size": 912
     },
     {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/Web服务器/nginx-nginx.md",
+      "sha256": "0bed9706e2c84d112f04afba1519cda5be2d9579fb35ebe90574264eb84acf3d",
+      "size": 2800
+    },
+    {
       "path": "GitHub项目分析/项目分类库/基础设施-DevOps/averygan-reclip.md",
       "sha256": "e554106357b5091c05f708895b8c1f61f7d1aa697ce356dcfe95b9f5559ab6e8",
       "size": 974
     },
     {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/deepseek-ai-3FS.md",
+      "sha256": "567332d6bbbc6591941dc2aac96c4f6bd02843678f075077f0281d44e1b3f7ec",
+      "size": 1534
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/fluxcd-flux2.md",
+      "sha256": "ddacc5bbbcf5ab0f244113d6a39beebc29595b92c9aebc74f62819d5a5bf6b04",
+      "size": 847
+    },
+    {
       "path": "GitHub项目分析/项目分类库/基础设施-DevOps/getsentry-sentry.md",
       "sha256": "ebfee6177829ff5e8f4ac7fca7e4cd1f9af80973b088d2f7882813bb5146073d",
       "size": 887
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/helm-helm.md",
+      "sha256": "31327403d27723e87c852122365c58f99955a32fbb73c4084ffe6e5a3b7570a3",
+      "size": 928
     },
     {
       "path": "GitHub项目分析/项目分类库/基础设施-DevOps/jenkinsci-jenkins.md",
@@ -1461,6 +2261,21 @@
       "path": "GitHub项目分析/项目分类库/基础设施-DevOps/kelseyhightower-kubernetes-the-hard-way.md",
       "sha256": "361aedcd11757bc80b3bbe293af77ef05a09072e6d0df8c136ba3ac2f6bccedf",
       "size": 940
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/louislam-uptime-kuma.md",
+      "sha256": "c5206a1926f7a6ffd2c1d0926fdef47eec4186a90a51c291f8e84eb95c4a87b0",
+      "size": 856
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/n8n-io-n8n.md",
+      "sha256": "2da0b0f740bb1c36131da54cb1c1647558bddd44b81c591a8c312ed4a1cd0ccd",
+      "size": 1414
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/基础设施-DevOps/rancher-rancher.md",
+      "sha256": "2dd0df7854a99fdfdec835499b88ad5aadeb71edd2ca3e3c733610452d548618",
+      "size": 884
     },
     {
       "path": "GitHub项目分析/项目分类库/基础设施-DevOps/云开发工具包/aws-agent-toolkit-for-aws.md",
@@ -1504,8 +2319,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/AI工程教程/rohitg00-ai-engineering-from-scratch.md",
-      "sha256": "aeb21f7f9d45456ced87ed8edf71c51373f2df292339cf169aa9e8cb6731ca48",
-      "size": 1809
+      "sha256": "e2274fd8439bb80ad612523be79cdcf1e4ae8d142ab30033e1f3ebddcb40c08a",
+      "size": 1846
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/AI应用模板/Shubhamsaboo-awesome-llm-apps.md",
@@ -1538,6 +2353,11 @@
       "size": 954
     },
     {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/FlashML-org-FreeToken.md",
+      "sha256": "069a1dfa977f7d1dbab8c1bf192338a28b4ebf7c8f0dc5faffa8b02ca53d53e0",
+      "size": 1050
+    },
+    {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/LLM教程/mlabonne-llm-course.md",
       "sha256": "68d05601df866c1e44363124a8943ce385c58d35dfddaae22d5f555e76a9b291",
       "size": 884
@@ -1546,6 +2366,16 @@
       "path": "GitHub项目分析/项目分类库/学习资源-其他/MoonTechLab-LunaTV.md",
       "sha256": "ec9b991be66dbabdfc2199dcb924adf5246fe006811d1626688154330c5030a4",
       "size": 978
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/Universidade-Livre-ciencia-da-computacao.md",
+      "sha256": "1b1ed0f7d05860d96fd7eb7d661fff8c99a56a9aa87d566249ae96a62e34320b",
+      "size": 1116
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/XiaomingX-ai-money-maker-handbook.md",
+      "sha256": "cc5fb272bd9b67f248491600b662210f644a59dadb2cbcff0d09d3ccc029cc86",
+      "size": 906
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/asciimoo-hister.md",
@@ -1568,6 +2398,11 @@
       "size": 857
     },
     {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/f-prompts.chat.md",
+      "sha256": "a83f6332812800d5faab802970b75028b045b4081c463d6621849b9d922cf3a9",
+      "size": 1420
+    },
+    {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/google-research-timesfm.md",
       "sha256": "8a3c9683bbe009a1ff19e7223880ba718f4905be4357d6a2db97a54bb3808842",
       "size": 1042
@@ -1583,9 +2418,24 @@
       "size": 840
     },
     {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/hyprwm-Hyprland.md",
+      "sha256": "4456ab4e7cc8fb471077afc06daa3fc437f9d68780f26f6cdf3b0671687d8524",
+      "size": 1045
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/jamwithai-production-agentic-rag-course.md",
+      "sha256": "a9ce796bdd4ecf70d85186b0dfaebe3069a2d8360f4637afcfcc5ababd4e13a8",
+      "size": 1489
+    },
+    {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/liquidslr-system-design-notes.md",
       "sha256": "145dd662994b53dac32867d9144cf9d0f43678ff5f2e8d0ebcb7502ce4566d5d",
       "size": 864
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/lukasz-madon-awesome-remote-job.md",
+      "sha256": "12199ac0d7b74d64b7767d55a5a73bf727eaa388f64d7904dab458364c4e2f98",
+      "size": 1779
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/mahlernim-google-timeline-visualizer.md",
@@ -1603,14 +2453,24 @@
       "size": 912
     },
     {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/mpv-player-mpv.md",
+      "sha256": "0243530a60b7285f1eff57646a09c1b6a15535c731c8cd88d5aa222083b3cb36",
+      "size": 825
+    },
+    {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/openbao-openbao.md",
       "sha256": "18fbb01a02d1f98ec911410cffb2822c52322599e081f4e0ab55c56eaefd84cc",
       "size": 965
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/p-e-w-heretic.md",
-      "sha256": "07ba8741ae2d69b37ab8d5411dc234b4be4b8c9fd6b662c8805085230200239a",
-      "size": 913
+      "sha256": "0f1d8cf85d898fa2bc5412d97d34d064ee896ebfad12aee39ff763bd7e269103",
+      "size": 949
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/rails-rails.md",
+      "sha256": "72038d142807079ed4ad577eb8c6c063f1186cd9581ced91e0230ca367c59b00",
+      "size": 790
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/ruanyf-weekly.md",
@@ -1619,8 +2479,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/rust-lang-rust.md",
-      "sha256": "21380831d64a9fb8de72518a8946a291c0bad005c4ec3e4425c0230df434f72f",
-      "size": 898
+      "sha256": "74efb2e8bb77e19810264d9418918132ea18bc9c614834e3fa8f0d5e49a7c629",
+      "size": 935
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/shanraisshan-claude-code-best-practice.md",
+      "sha256": "17004e66fd891357def4d7a96795f508688966399fe5730d00ea27cea5f9c3ed",
+      "size": 1699
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/sngyai-Sequoia-X.md",
@@ -1629,8 +2494,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/tailscale-tailcat.md",
-      "sha256": "69703045dfb2ef3af289bb6e4ec12a144675dccdef92044fb535fe6eb2fe8166",
-      "size": 921
+      "sha256": "73ea0930ddecd573944626b33ddeb00da47807bc9b25a2d74a5d2a464184587d",
+      "size": 957
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/zyronon-TypeWords.md",
@@ -1643,9 +2508,14 @@
       "size": 1727
     },
     {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/历史可视化/DeanChensj-jiangshan-map.md",
+      "sha256": "80e73ad15b6368380b7ef32a529b46a2e5d9133343f7dffda1f2fba25cb589c2",
+      "size": 1015
+    },
+    {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/命理工具/Renhuai123-ziwei-doushu.md",
-      "sha256": "4c48c1af8754208b789d6216ab4ff461b4cd8489bdfa34c5f751ea90a0ba55eb",
-      "size": 1031
+      "sha256": "544ff6571f0ebf937e48ef5123f321297e587f6d0efe6ae8fea3a5708c4f825d",
+      "size": 1149
     },
     {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/学习工具/ankitects-anki.md",
@@ -1698,6 +2568,16 @@
       "size": 1426
     },
     {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/算法实现/TheAlgorithms-Java.md",
+      "sha256": "c5e2f8cea108781ba164566ca8ec3515c781755ec0c55bee4d995114bffa0f09",
+      "size": 842
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/学习资源-其他/系统提示词合集/togg53192-cmd-jailbreaks.md",
+      "sha256": "c1d97702738adb3dbb3f62b22e46faefbd9069fc70d0f3c3e37215c0990afb68",
+      "size": 1207
+    },
+    {
       "path": "GitHub项目分析/项目分类库/学习资源-其他/编程学习/codecrafters-io-build-your-own-x.md",
       "sha256": "d602bfed6dcb1c23ff69584fdcec2d2571360b44bc0dbab2a1611553b6d8fd0f",
       "size": 1980
@@ -1728,6 +2608,11 @@
       "size": 1897
     },
     {
+      "path": "GitHub项目分析/项目分类库/安全/0x4m4-hexstrike-ai.md",
+      "sha256": "e5091cc4554407bd6d5f85c4974d35f770d078e8c4064007555053404f28d11a",
+      "size": 951
+    },
+    {
       "path": "GitHub项目分析/项目分类库/安全/AI Agent安全/uber-ADR.md",
       "sha256": "f53cd0fe25739121604bc0e994d8990669d64d1cd1e3db8ad79f33b30d15b692",
       "size": 1821
@@ -1739,13 +2624,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/安全/AI安全技能库/SnailSploit-Claude-Red.md",
-      "sha256": "5f3b4e5f14e8bb4fb5cf0d75463dac12a50aaeeedef4027545b9cbe1e14e4fcc",
-      "size": 1503
+      "sha256": "11c4744af3abb022a6ce2239754bc993d49a938418be573950656a0f016bb0be",
+      "size": 1540
     },
     {
       "path": "GitHub项目分析/项目分类库/安全/AI安全技能库/cloudflare-security-audit-skill.md",
-      "sha256": "f2b8afc9ea8c0925e3993255269a467e1e98a4305a8f0979342e1d662df376cc",
-      "size": 2899
+      "sha256": "be4d5e63d4ba4b61ebe3b657357cf3be2a20e2dd537397651c33b428883cafe8",
+      "size": 3045
     },
     {
       "path": "GitHub项目分析/项目分类库/安全/AI安全技能库/mukul975-Anthropic-Cybersecurity-Skills.md",
@@ -1773,14 +2658,39 @@
       "size": 1127
     },
     {
+      "path": "GitHub项目分析/项目分类库/安全/BaaRai-ARTEX.md",
+      "sha256": "53d141633f070ac29b24415a72b6bebc38739dc980f841ef8270de88c03d7123",
+      "size": 969
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/安全/BitterSecurity-Decepticon.md",
+      "sha256": "93291a88a69c1f13dd655f4d03adb0c080dc8796515e8407d268dd14896bd04f",
+      "size": 1093
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/安全/KeygraphHQ-shannon.md",
+      "sha256": "c1e6865a324d5ce34d429a584bc1c439c953410aa3b8da244dbcf3b47dcc0d79",
+      "size": 1695
+    },
+    {
       "path": "GitHub项目分析/项目分类库/安全/NVIDIA-OpenShell.md",
       "sha256": "3aa6bdfea64d74d495c861136fa940de5622bcf7614632eedacd6203997329da",
       "size": 1002
     },
     {
+      "path": "GitHub项目分析/项目分类库/安全/NVIDIA-garak.md",
+      "sha256": "15e1fb9656f534607dc7f0c65cfcf822d7515f2882ef0db7b48fbbbd3ede87b5",
+      "size": 963
+    },
+    {
       "path": "GitHub项目分析/项目分类库/安全/OSINT/megadose-holehe.md",
       "sha256": "bae8fca9cd55d2f00df063544e78361a93bc0afd840c751bcd0d78b54a64b11f",
       "size": 1774
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/安全/OSINT/sherlock-project-sherlock.md",
+      "sha256": "1f42c82af2772736755725865bb68320c0e99167794c5eb605170e888ca6fcc1",
+      "size": 1204
     },
     {
       "path": "GitHub项目分析/项目分类库/安全/OSINT/smicallef-spiderfoot.md",
@@ -1793,14 +2703,39 @@
       "size": 1121
     },
     {
+      "path": "GitHub项目分析/项目分类库/安全/aquasecurity-trivy.md",
+      "sha256": "42585927c17ce59a5a9b50922f0978d0890fd1692fd9f8aff03fc3a553dcca37",
+      "size": 942
+    },
+    {
       "path": "GitHub项目分析/项目分类库/安全/bikini-exploitarium.md",
       "sha256": "5dcf865ae20c1db95aaab8bf43f30a81a169c520ff5b4f3d9b20950f6007a762",
       "size": 1204
     },
     {
+      "path": "GitHub项目分析/项目分类库/安全/hacksider-Deep-Live-Cam.md",
+      "sha256": "99c20884e5ca7ff9d278480f27047355cf9490fcd03ef2ef19575ca1e4653e3a",
+      "size": 1393
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/安全/openhackai-OpenHack.md",
+      "sha256": "caf0680120af7a2fee4820b1a2b68750c66c413a66c13c6316e481a19d4d7edd",
+      "size": 854
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/安全/yushui2022-Moltskin-Browser.md",
+      "sha256": "3c81b88e4f946bedbd157b8a42f0f57f08c6d74c117c47843deb9063b2fd8be7",
+      "size": 1029
+    },
+    {
       "path": "GitHub项目分析/项目分类库/安全/去中心化通讯/permissionlesstech-bitchat.md",
       "sha256": "6cdec5896190a958a6777be468559ffae93ce3495633692ea7f9681741d144b0",
       "size": 1919
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/安全/安全审计/openai-codex-security.md",
+      "sha256": "60f5100ad5a36018ad8df0b462b2bc083fa483464c67f2663eadb82c94228368",
+      "size": 1016
     },
     {
       "path": "GitHub项目分析/项目分类库/安全/移动安全/mvt-project-mvt.md",
@@ -1811,6 +2746,11 @@
       "path": "GitHub项目分析/项目分类库/安全/系统安全/imthenachoman-How-To-Secure-A-Linux-Server.md",
       "sha256": "075b590347234518f82b86a2a6144db7c4ea4cc3d75528970213d081108f658e",
       "size": 1892
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/安全/红队技能/elementalsouls-Claude-BugHunter.md",
+      "sha256": "672bb80bdfbc166245df4830ff04b743743180841fbc99f1a267e7e7790fe6ec",
+      "size": 1591
     },
     {
       "path": "GitHub项目分析/项目分类库/安全/网络审查规避/Flowseal-zapret-discord-youtube.md",
@@ -1879,8 +2819,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/1jehuang-jcode.md",
-      "sha256": "d9a124f886a2e503701fef4a7d280b52272e66c97672ca1edb8cd10e34143b6d",
-      "size": 1346
+      "sha256": "a09d3f6b786b9330446a6ce9fe8e3cee51db4ba524056463864b28f92deb8bea",
+      "size": 1419
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/Graphify-Labs-graphify.md",
@@ -1889,8 +2829,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/JetBrains-thinkrail.md",
-      "sha256": "693010569c91d8f81462abf8795874af92dd22837b20f09cf255f5ac3678c054",
-      "size": 1079
+      "sha256": "c292a95f46689998c9c4757ab1b5a98cd94f7dbb0d89fb8eca5498775a237763",
+      "size": 1167
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/MoonshotAI-kimi-cli.md",
@@ -1899,8 +2839,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/Nutlope-hallmark.md",
-      "sha256": "20ae73ac5f57507d5228a582fcf8874f6af2471316af9620e4d0f0ae01aaecea",
-      "size": 1962
+      "sha256": "cc4987a05035ecb4e9337962fef0b0ce9881be1d03715b93941d222100ed3436",
+      "size": 2039
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/QwenLM-qwen-code.md",
+      "sha256": "a48b490d3bc7a318ba5ffc6c1e20ba180f2f8b2eb10a4c27cae999340237210a",
+      "size": 952
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/bradautomates-claude-video.md",
@@ -1914,8 +2859,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/cursor-plugins.md",
-      "sha256": "69d6b08768a5c2eac77b73dcc628cd944f0197184c197135fec42b0e276bc19d",
-      "size": 2481
+      "sha256": "83dc695704f05810ff52e2136d05d98396fa5982d795d4a1dbd386a1a85a988d",
+      "size": 3164
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/davila7-claude-code-templates.md",
@@ -1924,8 +2869,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/earendil-works-pi.md",
-      "sha256": "a8c7f6a881cbd74777c4e1ba92249f293f4a47d89c843701f7cb8fced6e436cd",
-      "size": 2307
+      "sha256": "cacb6b2970e50eba3afeb7ead47ddf8294555f582f95edd914301f2639df1288",
+      "size": 2344
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/esengine-DeepSeek-Reasonix.md",
@@ -1939,8 +2884,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/github-spec-kit.md",
-      "sha256": "ad6698882b23962d9642a2122d9884b40ef6fd33725de842072fa4f628faa949",
-      "size": 1905
+      "sha256": "f6e5a62f56d54d76a194569978015d134cad68cffd70492a36cc85f980e6d39d",
+      "size": 1985
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/google-gemini-gemini-cli.md",
@@ -1949,8 +2894,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/mattpocock-skills.md",
-      "sha256": "0dbd39e4a597cb0dfd575bd69a50f685721f302a2c3f90cb28d969d03ab39817",
-      "size": 2843
+      "sha256": "36aa2bce825b00a17bfc191b37272400f25ff247c23b36f5a84c183d11534ddd",
+      "size": 3422
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/openai-codex.md",
@@ -1964,13 +2909,18 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/pingdotgg-t3code.md",
-      "sha256": "5fe347b482843509e1827a52e01792ade16c383bada9141539865fe2a2709ae3",
-      "size": 1936
+      "sha256": "b7a9df45b0b4f215b4dadc86bfb552143f0e5b176aa1e78fa112a5f1803f7914",
+      "size": 2128
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/shadcn-improve.md",
+      "sha256": "ca7d0dc46309b0473331e712ee20f2e5da9d34995d5406dcea9b3ddd651e3c78",
+      "size": 993
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/stablyai-orca.md",
-      "sha256": "e4cf5bf0a418604450560fafc70b5374a7c1456c3b896cb118960287f49a46de",
-      "size": 2522
+      "sha256": "b78373b67ce529dfee04403ad56a771101bb92dfa9804f83d906bda6c610d025",
+      "size": 2604
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI编程工具/virgiliojr94-book-to-skill.md",
@@ -1989,8 +2939,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI网关/Alishahryar1-free-claude-code.md",
-      "sha256": "5badb497c0dfd0bb559f780a77233694243c14383435b94217c3e5ad08437bdc",
-      "size": 2318
+      "sha256": "0d629c29c0c4e18f11bf8efa0c62871c7295446e8365920207d8931053b250a7",
+      "size": 2391
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/AI网关/NVIDIA-NeMo-Switchyard.md",
@@ -2008,9 +2958,14 @@
       "size": 1375
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Agent交付工作流/Tencent-LoopForge.md",
+      "sha256": "d201048e32b3b43f6e8bfe3c1d9a8ea2348a921b94d699c3717f75615ffef3b0",
+      "size": 1004
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent优化框架/affaan-m-ECC.md",
-      "sha256": "3d40d06dbd02b19cd8737a77d30d4446c90d2dedbbb1bea6024321f1836926b4",
-      "size": 2504
+      "sha256": "64861160198f25a2d48e6946351b7138544e3fe4adacb877dc66d800164ce72d",
+      "size": 2539
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent协作平台/chaitanyagiri-munder-difflin.md",
@@ -2038,24 +2993,49 @@
       "size": 1997
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能/NVIDIA-SkillEvaluator.md",
+      "sha256": "a7b5d7110f14d4a3e7dc0ec9ee30d64d926635ee14406f027d0a35ee6d19a43d",
+      "size": 1059
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能/garrytan-gstack.md",
+      "sha256": "55f03fd85d5179dff769222e7aa0b1ec4351a4be2b19858e467c419a59258185",
+      "size": 1057
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能/jakubkrehel-skills.md",
+      "sha256": "2a094b53af570ae902edfc066b43fa6045c4d058ea6827d1688fc097e0101e89",
+      "size": 761
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能/kajisho5-ffmpeg-skill.md",
+      "sha256": "f9d8b9bbcae3efc8b4e661681b08fb51aae23becf596dc5c14569e008e3bce85",
+      "size": 2823
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能/mvanhorn-last30days-skill.md",
-      "sha256": "b2d5aadd5e248b37003dba130f2526307ce4fa3639063adbfa6fe935e5391456",
-      "size": 2148
+      "sha256": "232df0ba7460f74490cfa4ff889961be386c71c4450da52c11dd65840d0b7f83",
+      "size": 2892
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能/obsidianmd-obsidian-skills.md",
+      "sha256": "02aa5321f621b3c83cf83f51e5b295b188cd7f0337d8d6b98285cb698e7100eb",
+      "size": 2466
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能框架/addyosmani-agent-skills.md",
-      "sha256": "691d2b8af75e3cf62c8fd9f377330ff82b5c77b7b09cf8f4be9fe7ab15fe4e8f",
-      "size": 2352
+      "sha256": "d54191718c5e947e6ff9c84ed484984cf88805c41e2ab7853b2d35a6942c2008",
+      "size": 2506
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能框架/anthropics-skills.md",
-      "sha256": "86d0214fa5283236a27cf6cbb8d6685060f1609e2dc6c4b0dde5fc43670ba493",
-      "size": 2409
+      "sha256": "1e9e0a84b1188c77fce801f5776e0b422e26672f4a0622ffb6903f0fc0a286d6",
+      "size": 2604
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能框架/google-skills.md",
-      "sha256": "9ffec910c9a06e03146dda77ea246b6eddff36c8a18a4b7f311cba022555f659",
-      "size": 1796
+      "sha256": "2f6e7e3a9069a00d8717e1b4106006a758dc12e88b89c90c346460d844872446",
+      "size": 1977
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能框架/kepano-obsidian-skills.md",
@@ -2064,8 +3044,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能框架/obra-superpowers.md",
-      "sha256": "6b60b4f0620e2534f9c126227f650913b033b6926420b70b534dd629cfe35440",
-      "size": 2996
+      "sha256": "ff991dc2b80db13616e13380c3bf6b6d01c7e61d39f6324716bc89953d1b0ceb",
+      "size": 3790
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent技能框架/rlaope-oh-my-hermes.md",
@@ -2073,9 +3053,14 @@
       "size": 2356
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Agent管理/CopilotKit-OpenBot.md",
+      "sha256": "24f02ef928f0fd7782fc1a870b9053288dd807a58d867e056178b0ddd68ce7af",
+      "size": 1211
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent管理/nightly-labs-openbot.md",
-      "sha256": "36a4329abd391123b09192dd172d46794cf62af81548e6b8db752a4d43e2b850",
-      "size": 1086
+      "sha256": "40a1b28e896e7d2ff92c7031dcdea38b082ea184ad495bd37b98a8fd6bc02048",
+      "size": 1172
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Agent记忆/akitaonrails-ai-memory.md",
@@ -2098,19 +3083,34 @@
       "size": 930
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Claude插件/anthropics-claude-quickstarts.md",
+      "sha256": "6dd4923c0b89ad5993a7377a29a2fd718ecd7c58b9956e827e2daeff35438289",
+      "size": 924
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/Claude插件/anthropics-knowledge-work-plugins.md",
       "sha256": "98fa9990e3f57db7768b3c6ccb7e1cb0ac5da8e64ef8167d0ebf024bbbe9fe2b",
       "size": 2452
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/DietrichGebert-ponytail.md",
-      "sha256": "5225bcd93b007e127e6958a9a79c7c0a18bdfde52c11eadf4a6182e368805166",
-      "size": 1558
+      "sha256": "aa63ad71f9fa6958c02780649aa8e7e13a614ee59125d438f489288a4b0bd1cb",
+      "size": 1675
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Git工具/max-sixty-worktrunk.md",
-      "sha256": "fa46cd4de0567b5784c1a3bafa143b1f49dbce1245c36197bd5cfd6e0b1dfa66",
-      "size": 1448
+      "sha256": "4e5045586a8cd9f928b1d6b4e1df460b84668ede33ac20f5b30877c2f0fcc83e",
+      "size": 1598
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/HeyPuter-everything.md",
+      "sha256": "3833833c8be6483104d85f47e17e3a68f77d5d67cee48c50c220092a318ae817",
+      "size": 941
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Infisical-infisical.md",
+      "sha256": "1cfb4f33d354d4f57e11044dbec98b9f5748cd18eec8d184835124cffd706927",
+      "size": 1177
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/JetBrains-go-modern-guidelines.md",
@@ -2119,8 +3119,13 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/JuliusBrussee-caveman.md",
-      "sha256": "0e2e55134d3063318e6db8c80b8cbe02e902a8ff949734ad00f5de069537cd28",
-      "size": 981
+      "sha256": "274e8c4ee59242da5b82f85bc0b8f9735ad15d4e370f06d5dce18c123a5c3af0",
+      "size": 1019
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/KKKKhazix-khazix-skills.md",
+      "sha256": "8fd6a56a865f2c23eaa98a1639355adf431a8f21dff235a28abbf455027e3630",
+      "size": 1099
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/MCP开发框架/PrefectHQ-fastmcp.md",
@@ -2144,13 +3149,33 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Node.js工具/nvm-sh-nvm.md",
-      "sha256": "e74d28cb165b29e257caaeca7e0882c3cb2049d3ee12f99bdcb42f4fc9c55f19",
-      "size": 1964
+      "sha256": "bbd9e6784434a346457f56d5d4ae23d4a3c3d3189f5f862102a096d7152a85fe",
+      "size": 2036
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/RinDig-icm-architect.md",
+      "sha256": "3d6032e1875f935ae1590454a33c0358a1c0ecfb1e39a8a130e9844183a76d4d",
+      "size": 1196
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/Web数据API/firecrawl-firecrawl.md",
-      "sha256": "f7cdcbf8eeb4fb458aa70ae7379beb99733b58f99296cad39ea339a8ec98aaa5",
-      "size": 2244
+      "sha256": "9f7bf0b73a0bc9d38b9ed17db6b678058331c4799c4c6565504f5fd778b6b88a",
+      "size": 2808
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/Zaneris-passenger.md",
+      "sha256": "7eb4680e785cd02c8f37ce1876123e5c8c0cc85d806bffde5177ebfc51594233",
+      "size": 1611
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/abhinavxd-libredesk.md",
+      "sha256": "609eeb47be15d2a7563870536100112aeb148cf2926705676e51c9bf694dfdca",
+      "size": 999
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/anthropics-claude-code-action.md",
+      "sha256": "defd42dced3bd034d3590af236e20da8d61d639d8593390fce1bb2ee00c7a669",
+      "size": 911
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/anthropics-claude-code.md",
@@ -2161,6 +3186,11 @@
       "path": "GitHub项目分析/项目分类库/开发者工具/anthropics-claude-plugins-official.md",
       "sha256": "87f5e9900b02de38c128187eac3b8269006d91796d1ab83c564c7647a8789f97",
       "size": 1189
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/astral-sh-ruff.md",
+      "sha256": "db4160e5cea5f669eaa36fd52b0ab1a8169860eff12fd470695af249edfb6e8d",
+      "size": 903
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/bigskysoftware-htmx.md",
@@ -2178,9 +3208,19 @@
       "size": 1085
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/ccch1mneyyy-dsh-TUI.md",
+      "sha256": "fdecb1207d1ef7a5e85a84750a96dd358edcbca6a6b1e1daa0f905810a36eb4a",
+      "size": 868
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/checkstyle-checkstyle.md",
       "sha256": "fb2f675d17a77256c76b1510d393c8b441ae9ef04d4a3e57870f253409881cba",
       "size": 1165
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/danieldaeschle-rusty-teams.md",
+      "sha256": "d18dcaab86cbb0763e899fdefdbe70606d5505844de90a16f6ca9ecb4017d020",
+      "size": 984
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/docling-project-docling.md",
@@ -2188,14 +3228,59 @@
       "size": 891
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/ethanplusai-sellbird.md",
+      "sha256": "e2dac1c43a511147676c3b0d8270307ae65dbd072ec237777e94540af1e83a92",
+      "size": 983
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/fastrepl-anarlog.md",
+      "sha256": "3a498c6f1a825a6f8e962767bf0ecd385c721c65de6390b330c8baa8fe025cb3",
+      "size": 1066
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/firebase-firebase-ios-sdk.md",
       "sha256": "58f73724aa49edc693301cd037e0087e14b658cdd9c803d408d0af92c626fcaa",
       "size": 854
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/forcedotcom-sf-skills.md",
+      "sha256": "5c20cab8b4b3f6d6ebd68b168bf90ac2a41444c07b9bcdeb3aceab4f3540d3a9",
+      "size": 1041
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/google-gemini-demolab.md",
+      "sha256": "a7070d4513479e4620934ef6445314da94c9391599f3ded790eddb1f550a01f8",
+      "size": 1456
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/google-gemini-gemini-skills.md",
+      "sha256": "2b38cf9752f29aa4c3171b735ec76d47c8d9ee268bcc009e51d0bfaabfafc02f",
+      "size": 979
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/google-or-tools.md",
+      "sha256": "428b895bc77b5f58700add3d9fbce23fd6eb564de0d1edfe44548de7ad0cb56a",
+      "size": 909
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/google-research-harness2.md",
+      "sha256": "7b5e0227571c8f1ca052292d48eb8509d34ae90246729380a71e93320916c253",
+      "size": 1012
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/jackwener-OpenCLI.md",
+      "sha256": "639b8c7760e3c3888058e3a4d3e7e4a8fcdff51bc146935e826dc4ba04093adf",
+      "size": 1693
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/k1tbyte-Wand-Enhancer.md",
       "sha256": "dcab43b7c2ddafc1feae2cf85298815dc7d28f2fd17353ee0b5d805fe6f525e7",
       "size": 887
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/kalil0321-reverse-api-engineer.md",
+      "sha256": "21ac7274d10a40c861ee0230a0c790001a7909e5b01751de85eca779a66bba1e",
+      "size": 1787
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/makeplane-plane.md",
@@ -2218,9 +3303,54 @@
       "size": 946
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/nextlevelbuilder-ui-ux-pro-max-skill.md",
+      "sha256": "fe23f2e08a49106e45d04d593fd9bf3918066d53dd60ee5fc034e1202ed73a19",
+      "size": 1496
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/opendatalab-MinerU.md",
+      "sha256": "28f531791cb1e0ed039ede4e5a5afdf39c52558d3a0e0167261dee0464554703",
+      "size": 921
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/prettier-prettier.md",
+      "sha256": "ba44ee5dd180668034f7708e17136433948d72df73aad7aaf390be0f734556ac",
+      "size": 870
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/pydantic-monty.md",
+      "sha256": "8073ceea60bf6d5444b08b6be1ac7ad02f332de16d3be76e5d1e3c4e833cb237",
+      "size": 966
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/pydantic-pydantic.md",
+      "sha256": "5aca5058bef30ea33ed5fa789e72a0f1e1813d7a21a4ee1d5044974b3574bb95",
+      "size": 1126
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/ruvnet-ruflo.md",
-      "sha256": "63ee9ebb578f819959391e77362197a9bdd3d2ec219a6c70f3235be81b768528",
-      "size": 1152
+      "sha256": "80001aaa119175a983a1e6ce2acff6e0c46d4b5d9c85b7804116f403861e55c4",
+      "size": 1223
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/scenario-labs-skills.md",
+      "sha256": "0ea1419668ec40a345390e0a3911affb0f248a2d22f76ef8e8631923cec90075",
+      "size": 1000
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/sergebulaev-linkedin-skills.md",
+      "sha256": "3c86d1470394862aad74d99ae5fd162f885b4b7941974964f336152d108b62ac",
+      "size": 965
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/sickn33-agentic-awesome-skills.md",
+      "sha256": "4170b7d4f3f62c7204e3b61258f553eef79d1917ff7f252a8ab402201b338cc5",
+      "size": 1092
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/symfony-symfony.md",
+      "sha256": "a7c6624d8a59bd0ff990db2271d1440d21a328f592318337fa79304f02000b3d",
+      "size": 817
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/tt-a1i-archify.md",
@@ -2228,9 +3358,24 @@
       "size": 1087
     },
     {
+      "path": "GitHub项目分析/项目分类库/开发者工具/zed-industries-gpui.md",
+      "sha256": "a09fd927535b96197b9beff22a1eff0b23a6f94a20f2057080a388c661d470a5",
+      "size": 908
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/zed-industries-zed.md",
+      "sha256": "5d54951b1470574a5bc7b4c1fe02e0235e278d74d2d53182e8634c1d813c087c",
+      "size": 1026
+    },
+    {
       "path": "GitHub项目分析/项目分类库/开发者工具/代码协作/github-gh-stack.md",
       "sha256": "ee53b8e0ee1999bff910c8382e1069ba2d848eeb47fe436c3f83a572e8953377",
       "size": 1744
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/代码审查/The-PR-Agent-pr-agent.md",
+      "sha256": "e65f1a37dbafed513c9dd9830dc5ff7b21634e2dd81ec03e93adf50ec4960d3f",
+      "size": 972
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/代码审查/agavra-tuicr.md",
@@ -2239,13 +3384,18 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/代码审查/alibaba-open-code-review.md",
-      "sha256": "ab327bd2191de4a89f8ab90b916e2ec0f6701a615f7b24def0a53b29d08083fd",
-      "size": 1745
+      "sha256": "5fe4f1054205b12b0bc6bdfd784776df608de46ab885174a6a605f8c5cb295ea",
+      "size": 2150
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/包管理工具/Homebrew-BrewUI.md",
       "sha256": "2e4e98153e177cdfaf2b958b084402fa4941f1b72fb146565d28ccb967167578",
       "size": 1657
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/开发者工具/包管理工具/astral-sh-uv.md",
+      "sha256": "67ae61ce0df58c167a499fca0bd699b086ffe19a6f0ed2e52775e6e42e367394",
+      "size": 966
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/应用框架/cordiverse-cordis.md",
@@ -2264,8 +3414,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/本地LLM工具/AlexsJones-llmfit.md",
-      "sha256": "cb2e39b6b817f9e74583718e8e9852e4f68a648f2da971df20a1575a4455b30d",
-      "size": 2144
+      "sha256": "6e1e28bf9e3ae6ce4899e28cf8f9513c82a41a60742b751920c7d9e1f784b30f",
+      "size": 2216
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/架构工具/likec4-likec4.md",
@@ -2294,8 +3444,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/设计技能/elayadesign-ai-design-skills.md",
-      "sha256": "f80e2dcee9868793df8074ca1ada65b45b24bb6e6581ebb22710a1413244225b",
-      "size": 1099
+      "sha256": "ca4b5f8255d04492ea96b7a3f1b7195dc5eac19cb39c103d4e89c978f16a820e",
+      "size": 1188
     },
     {
       "path": "GitHub项目分析/项目分类库/开发者工具/调试工具/EpicGames-raddebugger.md",
@@ -2303,9 +3453,24 @@
       "size": 2221
     },
     {
+      "path": "GitHub项目分析/项目分类库/数据-数据库/elastic-elasticsearch.md",
+      "sha256": "a24e4cc392a67881fd9de924d6b93a36874a563b5a245186fb65a7d4e4b0e575",
+      "size": 895
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/数据-数据库/prometheus-prometheus.md",
+      "sha256": "d0716ee1a5af5046b6972762d016e8af0525ed59bfabc72972a02f5d8ea365a4",
+      "size": 931
+    },
+    {
       "path": "GitHub项目分析/项目分类库/数据-数据库/t8y2-dbx.md",
       "sha256": "afb926b5d208a6012e2e368cc39bf5eaf9c26ff6ae19fa24e7a43cac6e503819",
       "size": 1226
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/数据-数据库/unitycatalog-unitycatalog.md",
+      "sha256": "65ef91709825551572ab819a9007c639ca855bebfe888e7702b66cc350bde646",
+      "size": 931
     },
     {
       "path": "GitHub项目分析/项目分类库/数据-数据库/数据库工具/OtterMind-Chat2DB.md",
@@ -2321,6 +3486,11 @@
       "path": "GitHub项目分析/项目分类库/数据-数据库/结构化数据集/hasaneyldrm-exercises-dataset.md",
       "sha256": "303ad1ba855a7cf9af3c4096ccf115408d863b3ce2dd457cf930cb51b9f3678f",
       "size": 1845
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/游戏-图形/0x0funky-agent-sprite-forge.md",
+      "sha256": "bb39494bbed1c4a0707f34888bf3863a28b270d7c833935fcfe57275b41c57eb",
+      "size": 1111
     },
     {
       "path": "GitHub项目分析/项目分类库/游戏-图形/3D图形/armory3d-armorpaint.md",
@@ -2343,14 +3513,34 @@
       "size": 2041
     },
     {
+      "path": "GitHub项目分析/项目分类库/游戏-图形/Donchitos-Claude-Code-Game-Studios.md",
+      "sha256": "abb7c1bd8dc3f74ffe522228037737ed594f2930fb500ed10d999eac218c19e8",
+      "size": 1222
+    },
+    {
       "path": "GitHub项目分析/项目分类库/游戏-图形/Minecraft服务器/Pumpkin-MC-Pumpkin.md",
       "sha256": "bddfe487755930bc01d22531d7ac4aec67585decc394d23b959eb19fb05da535",
       "size": 1601
     },
     {
+      "path": "GitHub项目分析/项目分类库/游戏-图形/PathOfBuildingCommunity-PathOfBuilding-PoE2.md",
+      "sha256": "e6958da45dbfa2c239cb73d8bbe224838e913988cf0d951edcad1618ddc60272",
+      "size": 989
+    },
+    {
       "path": "GitHub项目分析/项目分类库/游戏-图形/anthropics-claude-plugins-community.md",
       "sha256": "99862537d34ee6e1bf869290a322a61682623d906d08816fc1e4f3142114d34f",
       "size": 1048
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/游戏-图形/floci-io-floci.md",
+      "sha256": "5cda8c05fef0789be84426f1b733235cb005b31633f5eaca7696aa89225dcb2b",
+      "size": 938
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/游戏-图形/horizon-rust-horizon.md",
+      "sha256": "35229230fdbcb5a1447a9bcd72f5a0d902d274baf7a42b466140edb3ad15fd07",
+      "size": 1010
     },
     {
       "path": "GitHub项目分析/项目分类库/游戏-图形/paperless-ngx-paperless-ngx.md",
@@ -2423,6 +3613,11 @@
       "size": 1112
     },
     {
+      "path": "GitHub项目分析/项目分类库/移动开发/watchOS/pookjw-HermesEnabler.md",
+      "sha256": "ef84936ae28bde69cad79fd8bd815d67dde3b57493d15b441ab9ed2f27dff92c",
+      "size": 1013
+    },
+    {
       "path": "GitHub项目分析/项目分类库/移动开发/xtool-org-xtool.md",
       "sha256": "51c94d400f72e16f02bb152b7ca9f44ea21725bb76176a5cabe0f96c52b9095a",
       "size": 984
@@ -2463,9 +3658,19 @@
       "size": 1757
     },
     {
+      "path": "GitHub项目分析/项目分类库/系统-底层/anomalyco-hex.md",
+      "sha256": "e7eee033eced9941050690a8b93cad19e9f553b18a414b679057ec8905305333",
+      "size": 857
+    },
+    {
       "path": "GitHub项目分析/项目分类库/系统-底层/fmtlib-fmt.md",
       "sha256": "0a0c90d02f0bdeb96880f71f956710829cd8a1f7ca21984055d50cf3602146f5",
       "size": 836
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/系统-底层/golang-go.md",
+      "sha256": "f9ad32ce099e7d2dc883b6b6c4f1f23e44b4cc12bd6e7bff9cb189eb2f3f1839",
+      "size": 1111
     },
     {
       "path": "GitHub项目分析/项目分类库/系统-底层/llvm-llvm-project.md",
@@ -2476,6 +3681,11 @@
       "path": "GitHub项目分析/项目分类库/系统-底层/macOS启动器/abue-ammar-tinycast.md",
       "sha256": "938e663237efd9ad1932fa1032be0b01843db0073ec688a2ae93c28187f7e9c4",
       "size": 2121
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/系统-底层/ravindu644-Droidspaces-OSS.md",
+      "sha256": "eb5695b9aab39dc10d7dbc71fe59dc18e7d694803a80a3f6a69439e98af6fb22",
+      "size": 1055
     },
     {
       "path": "GitHub项目分析/项目分类库/系统-底层/下载工具/agalwood-Motrix.md",
@@ -2491,6 +3701,11 @@
       "path": "GitHub项目分析/项目分类库/系统-底层/下载工具/tonhowtf-omniget.md",
       "sha256": "7445a8f897bb911a3faae79b2936e45761605a8d2d9da685b76a6e0e2e1dfed8",
       "size": 1651
+    },
+    {
+      "path": "GitHub项目分析/项目分类库/系统-底层/压缩算法/lz4-lz4.md",
+      "sha256": "57b26f23487b01d876bf268653fb7958c3b659c633c74861e522c6856078d0db",
+      "size": 872
     },
     {
       "path": "GitHub项目分析/项目分类库/系统-底层/外设工具/AprilNEA-OpenLogi.md",
@@ -2519,8 +3734,8 @@
     },
     {
       "path": "GitHub项目分析/项目分类库/系统-底层/编程语言/php-php-src.md",
-      "sha256": "14cddf62ffb869a13ff00ad6860214c66910f682713f251671e5fff9eb37f94c",
-      "size": 964
+      "sha256": "58c0ef4d574a2d5fefc7af11abe6d0b54e5661b6acefaf6029dbd64f98fcb3e8",
+      "size": 998
     },
     {
       "path": "GitHub项目分析/项目分类库/系统-底层/网络编程/chriskohlhoff-asio.md",
@@ -2664,7 +3879,7 @@
     },
     {
       "path": "content-version.json",
-      "sha256": "f41359149e94f36e595fb2af624afbadc449051afca3a044381a519af19fde15",
+      "sha256": "991ba59630b99f2b12dd25c51dcfbe9f2291c2366307be9cc52104c9265c148e",
       "size": 70
     }
   ]
