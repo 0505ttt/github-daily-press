@@ -17,7 +17,10 @@ from .privacy import PATTERNS, check_changes, scan_paths
 from .public_content import EditorialContentError, sanitize_editorial_content
 from .sync import _SyncLock
 
-REPORT_NAME = re.compile(r"GitHub热点(?:日报_\d{4}-\d{2}-\d{2}|周报_(?:\d{4}-W\d{2}|\d{4}-\d{2}-\d{2})|月报_\d{4}-\d{2})\.html\Z")
+# 周报/月报不导入：W45 起为本地聚合补发版（无标准 5 列速览表，2026-11-05 补发时已注明），
+# 无法通过"有效榜单"解析校验，曾致公开站自 2026-10-28 起静默断更；口径与杂志页一致（杂志同样只收日报）。
+# 如需恢复周报/月报导入，需先为这些期补齐标准速览表。
+REPORT_NAME = re.compile(r"GitHub热点日报_\d{4}-\d{2}-\d{2}\.html\Z")
 AI_NAME = re.compile(r"\d{4}-\d{2}-\d{2}-AI日报\.md\Z")
 PUBLIC_PATHS = ["GitHub项目分析", "AI前沿资讯/日报", "dist", "tools/_杂志数据.json", "content-manifest.json"]
 MAX_FILE = 16 * 1024 * 1024
