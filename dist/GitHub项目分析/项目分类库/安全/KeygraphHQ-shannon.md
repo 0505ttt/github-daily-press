@@ -8,11 +8,11 @@
 
 - **仓库链接**：https://github.com/KeygraphHQ/shannon
 - **主语言**：TypeScript
-- **Star**：总计 54,059 | 今日新增 +673
+- **Star**：总计 56,478 | 今日新增 +444
 - **Fork**：暂未获取（今日未采集）
 - **首次上榜**：2026-12-14（#6）
-- **最近上榜**：2026-12-15
-- **累计上榜**：2 次
+- **最近上榜**：2027-01-02
+- **累计上榜**：3 次
 - **创建时间**：2025-09-27
 - **许可证**：AGPL-3.0
 - **官方描述**：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove impact.
@@ -41,3 +41,4 @@
 |------|---------|----------|---------|
 | 2026-12-14 | #6 | 53,419 | +83 |
 | 2026-12-15 | #9 | 54,059 | +673 |
+| 2027-01-02 | #7 | 56,478 | +444 |

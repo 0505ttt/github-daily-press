@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2027-01-02",
  "meta": {
-  "count_days": 162,
-  "count_daily": 160,
+  "count_days": 163,
+  "count_daily": 161,
   "count_weekly": 2,
   "count_monthly": 0,
   "count_backfill": 85,
@@ -17,13 +17,13 @@
    "GitHub热点日报_2026-07-15.pdf",
    "GitHub热点日报_2026-07-16.pdf"
   ],
-  "count_projects": 1610,
-  "count_repos": 497,
-  "count_archives": 533,
-  "count_ai_days": 38,
+  "count_projects": 1620,
+  "count_repos": 502,
+  "count_archives": 538,
+  "count_ai_days": 39,
   "span": [
    "2026-07-10",
-   "2026-12-30"
+   "2027-01-02"
   ]
  },
  "issues": [
@@ -27016,6 +27016,210 @@
     "miss_total": 0,
     "miss_desc": 0
    }
+  },
+  {
+   "id": "daily:2027-01-02",
+   "period": "2027-01-02",
+   "file": "GitHub热点日报_2027-01-02.html",
+   "date": "2027-01-02",
+   "issue": 161,
+   "type": "daily",
+   "weekday": "星期六",
+   "week": "2026-W53",
+   "month": "2027-01",
+   "backfill": false,
+   "snapshot": "",
+   "snapshot_url": "",
+   "wind": "2027 年首个上榜日，元旦后榜单明显清淡：10 席合计 5,488 星 （不足上周平均水平的三成）、仅 3 个项目过 800 星热标 。榜首是意外的硬件面孔—— NVIDIA GPU 的 UEFI 解锁工具 nv-uefi-unlocker（+1,564）首登即登顶 ；skills（+1,051）与 firecrawl（+909）两个 agent 底座老面孔跟上前三。今日 5 个新面孔全部为本刊首次收录 ，其中 MiniCPM-o（2024 年）、maigret（2020 年）、osv-scanner（2022 年）是老牌项目首次入册，\"老树回春\"与新工具（motty 把远程运维和 agent 装进一个窗口）平分秋色。AI 安全侦查赛道值得关注：AI 渗透（shannon）与 OSINT（maigret）同期在榜。",
+   "ai": [
+    {
+     "t": "OpenAI 数学仓库单日新增 39 份手稿，声称证明广义黎曼猜想",
+     "d": "🧮  — 约 42% 核心结果已进 Lean 形式化，但全部未经同行评审——\"声称\"与\"已验证\"须严格区分。",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "src": "TechCrunch"
+    },
+    {
+     "t": "AI 数学三方竞赛",
+     "d": "🏁  — Anthropic 研究员三周前用 Claude 宣布证明、斯坦福研究员同日发布\"完全不含 AI\"的证明；Maynard：\"这数学在我看来完全陌生\"。",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "src": "TechCrunch"
+    },
+    {
+     "t": "社交媒体进入\"用户控制算法\"时代",
+     "d": "📱  — Threads/Instagram/TikTok/Bluesky 四家先后开放信息流自定制。",
+     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "src": "TechCrunch"
+    },
+    {
+     "t": "2026 年 AI\"坟场\"盘点",
+     "d": "🪦  — Character.ai 破产、OpenAI 关闭 Atlas/Sora/DALL-E、Siri 延期致 Apple 2.5 亿美元和解；42% 公司 AI 项目投产前放弃。",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "src": "TechCrunch"
+    },
+    {
+     "t": "机器人公司排队借 SPAC 上市",
+     "d": "🤖  — 2026 年 SPAC 合并 6 家创 2021 年以来新高，Agility 已登陆纳斯达克。",
+     "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+     "src": "TechCrunch"
+    },
+    {
+     "t": "nv-uefi-unlocker 首登即登顶",
+     "d": "🔧  — NVIDIA GPU 的 UEFI 解锁工具，今日 +1,564 为全榜最高。",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "src": "GitHub"
+    },
+    {
+     "t": "firecrawl 回流前三",
+     "d": "🕷️  — \"AI Agent 的数据管道\"今日 +909，总星 22.8 万。",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "src": "GitHub"
+    },
+    {
+     "t": "MiniCPM-o 老树回春",
+     "d": "🎭  — 2024 年的端侧多模态模型重新进入视野，总星 28,379。",
+     "url": "https://github.com/OpenBMB/MiniCPM-o",
+     "src": "GitHub"
+    }
+   ],
+   "projects": [
+    {
+     "rank": 1,
+     "repo": "physicsdolphin/nv-uefi-unlocker",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "lang": "Rust",
+     "today": 1564,
+     "total": 9625,
+     "cat": "I-系统-底层 › 固件 › GPU 解锁",
+     "tagline": "📌 nv-uefi-unlocker",
+     "desc": "NVIDIA GPU 的 UEFI 预驱动解锁工具：在固件阶段解锁 Resizable BAR（SS+rebar+GPC/TPC 等），支持 Windows、Linux、Hackintosh 与所有 EFI 环境（Rust，GPL-2.0）。今日 +1,564 首登即登顶；总星 9,626。 总星 9,625，今日 +1,564。",
+     "field": "",
+     "hot": true
+    },
+    {
+     "rank": 2,
+     "repo": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "lang": "Shell",
+     "today": 1051,
+     "total": 364863,
+     "cat": "B-开发者工具 › AI编程工具 › Agent技能集",
+     "tagline": "📌 skills",
+     "desc": "TypeScript 教育者 Matt Pocock 公开的 AI 编程技能集：\"做真正的工程，而不是 vibe coding\"。本库在榜 36 次的长青项目，今日 +1,051 稳居第 2；总星 364,863。 总星 364,863，今日 +1,051。",
+     "field": "",
+     "hot": true
+    },
+    {
+     "rank": 3,
+     "repo": "firecrawl/firecrawl",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "lang": "TypeScript",
+     "today": 909,
+     "total": 228371,
+     "cat": "B-开发者工具 › Web数据API › AI爬虫平台",
+     "tagline": "📌 firecrawl",
+     "desc": "Y Combinator 孵化的 Web 数据 API 平台，定位\"AI Agent 的数据管道\"：一个 API 把任意 URL 变成 LLM 可用的 Markdown 或结构化数据。今日 +909；总星 228,371。 总星 228,371，今日 +909。",
+     "field": "",
+     "hot": true
+    },
+    {
+     "rank": 4,
+     "repo": "t8y2/motty",
+     "url": "https://github.com/t8y2/motty",
+     "lang": "Go",
+     "today": 124,
+     "total": 6924,
+     "cat": "B-开发者工具 › 远程工具 › AI 助手集成",
+     "tagline": "📌 motty",
+     "desc": "SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 协议集于一个原生窗口的 Go 桌面应用——\"远程运维 + agent\"的一体化入口。今日 +124 首登第 4 位；总星 6,925。 总星 6,924，今日 +124。",
+     "field": "",
+     "hot": false
+    },
+    {
+     "rank": 5,
+     "repo": "AlexsJones/llmfit",
+     "url": "https://github.com/AlexsJones/llmfit",
+     "lang": "Rust",
+     "today": 45,
+     "total": 42482,
+     "cat": "B-开发者工具 › 本地LLM工具 › 硬件选型推荐",
+     "tagline": "📌 llmfit",
+     "desc": "Rust 终端工具：自动检测 RAM/CPU/GPU，对数百个模型按质量、速度、适配度、上下文打分，告诉你哪些本地模型\"真的能跑好\"。时隔两周回流，今日 +45；总星 42,482。 总星 42,482，今日 +45。",
+     "field": "",
+     "hot": false
+    },
+    {
+     "rank": 6,
+     "repo": "OpenBMB/MiniCPM-o",
+     "url": "https://github.com/OpenBMB/MiniCPM-o",
+     "lang": "Python",
+     "today": 362,
+     "total": 28379,
+     "cat": "A-AI机器学习 › 多模态模型 › 端侧部署",
+     "tagline": "📌 MiniCPM-o",
+     "desc": "OpenBMB 的端侧多模态大模型：\"看、听、说，同时思考与行动\"，omni 能力主打消费设备可用——2024 年的老项目在端侧多模态回潮中重新进入视野。今日 +362 首登第 6 位；总星 28,379。 总星 28,379，今日 +362。",
+     "field": "",
+     "hot": false
+    },
+    {
+     "rank": 7,
+     "repo": "KeygraphHQ/shannon",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "lang": "TypeScript",
+     "today": 444,
+     "total": 56478,
+     "cat": "G-安全 › 渗透测试 › AI 渗透",
+     "tagline": "📌 shannon",
+     "desc": "\"面向 Web 应用与 API 的 AI 渗透测试员\"：分析源码、识别攻击向量并执行真实利用来证明影响。今日 +444；总星 56,478。 总星 56,478，今日 +444。",
+     "field": "",
+     "hot": false
+    },
+    {
+     "rank": 8,
+     "repo": "soxoj/maigret",
+     "url": "https://github.com/soxoj/maigret",
+     "lang": "Python",
+     "today": 684,
+     "total": 43777,
+     "cat": "G-安全 › OSINT › 用户名侦查",
+     "tagline": "📌 maigret",
+     "desc": "老牌 OSINT 工具：输入一个用户名即可在 3 万个网站中检索同名账号并汇总公开档案。2020 年项目首次进入本刊视野，与 shannon 同期上榜、安全侦查赛道热度抬头。今日 +684 首登第 8 位；总星 43,777。 总星 43,777，今日 +684。",
+     "field": "",
+     "hot": false
+    },
+    {
+     "rank": 9,
+     "repo": "google/osv-scanner",
+     "url": "https://github.com/google/osv-scanner",
+     "lang": "Go",
+     "today": 144,
+     "total": 12643,
+     "cat": "G-安全 › 漏洞扫描 › Google 官方",
+     "tagline": "📌 osv-scanner",
+     "desc": "Google 官方开源漏洞扫描器：基于 osv.dev 数据扫描依赖、SBOM 与容器镜像中的已知漏洞，支持 CI 集成。今日 +144 首登第 9 位；总星 12,643。 总星 12,643，今日 +144。",
+     "field": "",
+     "hot": false
+    },
+    {
+     "rank": 10,
+     "repo": "LadybirdBrowser/ladybird",
+     "url": "https://github.com/LadybirdBrowser/ladybird",
+     "lang": "Rust",
+     "today": 161,
+     "total": 73631,
+     "cat": "C-前端-Web › 浏览器引擎 › 从零构建独立浏览器",
+     "tagline": "📌 ladybird",
+     "desc": "自 Firefox 以来首个真正从零构建的独立浏览器引擎（LibWeb/LibJS 全自研，前 Apple WebKit 开发者 Andreas Kling 创立）。时隔近五个月回流，今日 +161；总星 73,631。 总星 73,631，今日 +161。",
+     "field": "",
+     "hot": false
+    }
+   ],
+   "meta": {
+    "quick_rows": 10,
+    "cards": 10,
+    "ai_items": 8,
+    "miss_total": 0,
+    "miss_desc": 0
+   }
   }
  ],
  "ai_days": {
@@ -34211,6 +34415,156 @@
      ]
     }
    ]
+  },
+  "2027-01-02": {
+   "date": "2027-01-02",
+   "file": "2027-01-02-AI日报.md",
+   "sections": [
+    {
+     "title": "一、大模型动态",
+     "items": [
+      {
+       "t": "OpenAI 数学仓库单日新增 39 份手稿：声称证明广义黎曼猜想（厂商自报，未经同行评审，媒体报道）",
+       "d": "2026-12-31 OpenAI 在公开数学仓库新增 39 份手稿（总数从 764 份增至 821 份、386 个结果族），声称证明 GL(n) 与 Rankin-Selberg L 函数零点均在临界线上的广义黎曼猜想，另有 Langlands 互反性、Hadwiger-Nelson 问题（平面色数恰为 7）、Navier-Stokes 爆破、宇宙监督假设失效等声明结果；仓库称约 42% 的核心结果已在 Lean 中形式化，但全部论文未经同行评审、由内部模型生成，截至 1-1 无独立数学家评估——\"声称\"与\"已验证\"须严格区分。、",
+       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+       "src": "TechCrunch 报道",
+       "sources": [
+        {
+         "src": "TechCrunch 报道",
+         "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+         "src": "MLQ 报道",
+         "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-grand-riemann-hypothesis-planes-7-colors"
+        }
+       ]
+      },
+      {
+       "t": "AI 数学的三方竞赛与数学家的陌生感（媒体报道）",
+       "d": "OpenAI 并非首个：三周前一位 Anthropic 研究员用 Claude 以完全不同的路径宣布证明黎曼猜想，双方就荣誉归属争执；同日斯坦福研究员 Alessandro Masullo 发布被同行称为\"完全不含 AI\"的证明。牛津数论学家 James Maynard 承认这些系统开始建立真正的理论，但\"这数学在我看来完全陌生\"；UCLA 的 Terence Tao 今年 1 月还把 AI 模型比作死记硬背却不真懂概念的学生——态度正在转变。",
+       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+       "src": "TechCrunch 报道",
+       "sources": [
+        {
+         "src": "TechCrunch 报道",
+         "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "二、Agent 与工程实践",
+     "items": [
+      {
+       "t": "社交媒体进入\"用户控制算法\"时代（平台功能盘点，媒体报道）",
+       "d": "信息流正从算法单方面决定转向用户自定制：Threads 的\"Dear Algo/Your Algo\"（公开或私下设定偏好，可选 1/3/7 天生效）、Instagram 的\"Your Algorithm\"（查看并调整平台认定的兴趣主题）、TikTok 的主题滑块加 AI 智能关键词过滤（过滤\"装修\"连带屏蔽\"翻新\"）、Bluesky 的自定义信息流市场——用户不离开平台也能主动训练算法。",
+       "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+       "src": "TechCrunch 报道",
+       "sources": [
+        {
+         "src": "TechCrunch 报道",
+         "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "三、GitHub 热门 AI 项目",
+     "items": [
+      {
+       "t": "mattpocock/skills",
+       "d": "（#2，+1,051）：\"给真正的工程师\"的 AI 编程技能集，本库在榜 36 次的长青项目，总星 364,863。",
+       "url": "https://github.com/mattpocock/skills",
+       "src": "GitHub",
+       "sources": [
+        {
+         "src": "GitHub",
+         "url": "https://github.com/mattpocock/skills"
+        }
+       ]
+      },
+      {
+       "t": "firecrawl/firecrawl",
+       "d": "（#3，+909）：网页抓取与数据提取 API——agent 的\"联网阅读\"底座，总星 228,371。",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "src": "GitHub",
+       "sources": [
+        {
+         "src": "GitHub",
+         "url": "https://github.com/firecrawl/firecrawl"
+        }
+       ]
+      },
+      {
+       "t": "OpenBMB/MiniCPM-o",
+       "d": "（#6，🆕 +362）：\"看、听、说，边思考边行动\"的端侧多模态 LLM（2024-01 老项目回流），总星 28,379。",
+       "url": "https://github.com/OpenBMB/MiniCPM-o",
+       "src": "GitHub",
+       "sources": [
+        {
+         "src": "GitHub",
+         "url": "https://github.com/OpenBMB/MiniCPM-o"
+        }
+       ]
+      },
+      {
+       "t": "soxoj/maigret",
+       "d": "（#8，🆕 +684）：按用户名从 3 万个网站收集账号档案的 OSINT 工具（2020 年老牌回流），总星 43,777。",
+       "url": "https://github.com/soxoj/maigret",
+       "src": "GitHub",
+       "sources": [
+        {
+         "src": "GitHub",
+         "url": "https://github.com/soxoj/maigret"
+        }
+       ]
+      },
+      {
+       "t": "google/osv-scanner",
+       "d": "（#9，🆕 +144）：Google 官方开源漏洞扫描器（基于 osv.dev 数据），总星 12,643。",
+       "url": "https://github.com/google/osv-scanner",
+       "src": "GitHub",
+       "sources": [
+        {
+         "src": "GitHub",
+         "url": "https://github.com/google/osv-scanner"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "五、产业与观点",
+     "items": [
+      {
+       "t": "2026 年 AI\"坟场\"盘点（年度盘点，媒体报道）",
+       "d": "TechCrunch 维护的失败清单：Character.ai 10 月破产出售、OpenAI 回滚 ChatGPT 超级应用改版并关闭 Atlas 浏览器/Sora 视频/Agent Builder/DALL-E、Google 关闭 Opal、Apple 因 Siri 一再延期付出 2.5 亿美元诉讼和解、Humane AI Pin 资产 1.16 亿美元卖 HP；vibe-coding 初创 Anything（估值 1 亿美元融资 1,100 万）与 Rocket 关停。共性：大平台挤压、产品市场契合度缺失、融资断裂；S&P Global 统计 42% 的公司在 AI 项目投产前就放弃。",
+       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+       "src": "TechCrunch 报道",
+       "sources": [
+        {
+         "src": "TechCrunch 报道",
+         "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+       ]
+      },
+      {
+       "t": "机器人公司借 SPAC 上市潮（产业报道）",
+       "d": "2026 年近 12 家机器人相关公司通过 IPO/反向并购/SPAC 在美上市，SPAC 合并 6 家为 2021 年以来新高；人形机器人 Agility 与 Churchill Capital XI 合并登陆纳斯达克（PIPE 2.01 亿 + 公众 1.64 亿美元），May Mobility、FORT Robotics 等待完成交易。资本密集型硬件难获 VC 青睐，SPAC 成融资替代路径——但多数公司仍在亏损。",
+       "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+       "src": "TechCrunch 报道",
+       "sources": [
+        {
+         "src": "TechCrunch 报道",
+         "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  },
  "projects": {
@@ -34735,6 +35089,32 @@
      "id": "daily:2026-09-19",
      "total": 5379,
      "today": 1306
+    }
+   ],
+   "src": "archive"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "lang": "Rust",
+   "cat": "I-系统-底层 › 固件 › GPU 解锁",
+   "tagline": "UEFI 预驱动 NVIDIA GPU 解锁器：SS+rebar+GPC/TPC 等，支持 Windows、Linux、Hackintosh 与所有 EFI 环境。",
+   "desc": "NVIDIA GPU 的 UEFI 预驱动解锁工具（2026-10-26 创建，Rust，GPL-2.0）：在 UEFI 阶段解锁 Resizable BAR（SS/rebar/GPC/TPC 等），覆盖 Windows、Linux 与 Hackintosh。总星 9,626。2027-01-02 首登本刊日榜并登顶——元旦后消费硬件 DIY 圈热度的缩影。",
+   "field": "",
+   "total": 9625,
+   "first": "2027-01-02",
+   "last": "2027-01-02",
+   "count": 1,
+   "records": [
+    {
+     "date": "2027-01-02",
+     "rank": 1,
+     "rank_label": "#1",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 9625,
+     "today": 1564
     }
    ],
    "src": "archive"
@@ -36176,10 +36556,10 @@
    "tagline": "从零构建的真正独立浏览器——不 fork 任何现有引擎，挑战 Chrome/Firefox 双寡头",
    "desc": "Ladybird 是自 Firefox 以来首个真正从零开始构建的独立浏览器引擎项目。由前 Apple WebKit 开发者 Andreas Kling 创立，不是任何现有浏览器的 fork——自己实现 HTML/CSS/JS 引擎（LibWeb 和 LibJS），从 SerenityOS 项目独立发展而来。2024 年成立非营利组织 Ladybird Browser Initiative 接管，计划 2026 年发布 Alpha 版。最近宣布将采用 Swift 作为未来语言。6.5 万 stars 的社区体量说明市场对打破 Chromium/Gecko/WebKit 三引擎垄断格局的强烈期待。项目在技术上代表了一种\"理想主义\"：在大家都用 Chromium 的时代，还有人愿意从第一性原理重新造浏览器。",
    "field": "",
-   "total": 65239,
+   "total": 73631,
    "first": "2026-08-11",
-   "last": "2026-08-11",
-   "count": 1,
+   "last": "2027-01-02",
+   "count": 2,
    "records": [
     {
      "date": "2026-08-11",
@@ -36190,6 +36570,16 @@
      "id": "daily:2026-08-11",
      "total": 65239,
      "today": 106
+    },
+    {
+     "date": "2027-01-02",
+     "rank": 10,
+     "rank_label": "#10",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 73631,
+     "today": 161
     }
    ],
    "src": "archive"
@@ -39663,6 +40053,32 @@
    ],
    "src": "archive"
   },
+  "soxoj/maigret": {
+   "repo": "soxoj/maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "lang": "Python",
+   "cat": "G-安全 › OSINT › 用户名侦查",
+   "tagline": "按用户名从 3 万个网站收集个人账号档案的 OSINT 侦查工具。",
+   "desc": "老牌 OSINT 工具（2020-06-27 创建，Python，MIT）：输入一个用户名即可在 3 万个网站中检索同名账号并汇总档案，报告含头像、简介等公开信息。总星 43,777。2027-01-02 首登本刊日榜第 8 位——与 shannon（AI 渗透）同期上榜，安全侦查赛道热度抬头的注脚。使用须遵守法律与目标网站条款。",
+   "field": "",
+   "total": 43777,
+   "first": "2027-01-02",
+   "last": "2027-01-02",
+   "count": 1,
+   "records": [
+    {
+     "date": "2027-01-02",
+     "rank": 8,
+     "rank_label": "#8",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 43777,
+     "today": 684
+    }
+   ],
+   "src": "archive"
+  },
   "KeygraphHQ/shannon": {
    "repo": "KeygraphHQ/shannon",
    "url": "https://github.com/KeygraphHQ/shannon",
@@ -39671,10 +40087,10 @@
    "tagline": "Shannon：面向 Web 应用与 API 的 AI 渗透测试员——读源码、找攻击面、跑真实利用",
    "desc": "官方描述：\"面向 Web 应用与 API 的 AI 渗透测试员\"——分析源码、识别攻击向量，并执行真实利用来证明影响。2025-09-27 创建，TypeScript，AGPL-3.0，总星 5.34 万。2026-12-14 首登本刊日榜第 6 位；本周 AI 攻防类项目集中上榜（ARTEX、Decepticon、security-audit-skill、shannon），\"AI 红队\"已是榜单的常驻主线。",
    "field": "",
-   "total": 54059,
+   "total": 56478,
    "first": "2026-12-14",
-   "last": "2026-12-15",
-   "count": 2,
+   "last": "2027-01-02",
+   "count": 3,
    "records": [
     {
      "date": "2026-12-14",
@@ -39695,6 +40111,16 @@
      "id": "daily:2026-12-15",
      "total": 54059,
      "today": 673
+    },
+    {
+     "date": "2027-01-02",
+     "rank": 7,
+     "rank_label": "#7",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 56478,
+     "today": 444
     }
    ],
    "src": "archive"
@@ -39747,6 +40173,32 @@
      "id": "daily:2026-12-28",
      "total": 1013,
      "today": 227
+    }
+   ],
+   "src": "archive"
+  },
+  "google/osv-scanner": {
+   "repo": "google/osv-scanner",
+   "url": "https://github.com/google/osv-scanner",
+   "lang": "Go",
+   "cat": "G-安全 › 漏洞扫描 › Google 官方",
+   "tagline": "Google 官方开源漏洞扫描器：基于 osv.dev 数据扫描依赖与镜像中的已知漏洞。",
+   "desc": "Google 官方漏洞扫描器（2022-11-14 创建，Go，Apache-2.0）：使用 osv.dev 数据库扫描项目依赖、SBOM 与容器镜像中的已知漏洞，支持 CI 集成。总星 12,643。2027-01-02 首登本刊日榜第 9 位。",
+   "field": "",
+   "total": 12643,
+   "first": "2027-01-02",
+   "last": "2027-01-02",
+   "count": 1,
+   "records": [
+    {
+     "date": "2027-01-02",
+     "rank": 9,
+     "rank_label": "#9",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 12643,
+     "today": 144
     }
    ],
    "src": "archive"
@@ -43986,6 +44438,32 @@
    ],
    "src": "archive"
   },
+  "t8y2/motty": {
+   "repo": "t8y2/motty",
+   "url": "https://github.com/t8y2/motty",
+   "lang": "Go",
+   "cat": "B-开发者工具 › 远程工具 › AI 助手集成",
+   "tagline": "SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 集于一个原生窗口的 Go 桌面应用。",
+   "desc": "一体化远程桌面工具（2026-10-22 创建，Go，Apache-2.0）：SSH、SFTP、端口转发、VNC/RDP 与 AI 助手、MCP 协议集于单一原生窗口——把\"远程运维 + agent\"放进一个应用。总星 6,925。2027-01-02 首登本刊日榜第 4 位。",
+   "field": "",
+   "total": 6924,
+   "first": "2027-01-02",
+   "last": "2027-01-02",
+   "count": 1,
+   "records": [
+    {
+     "date": "2027-01-02",
+     "rank": 4,
+     "rank_label": "#4",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 6924,
+     "today": 124
+    }
+   ],
+   "src": "archive"
+  },
   "google-gemini/demolab": {
    "repo": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
@@ -45601,10 +46079,10 @@
    "tagline": "把整个 Web 变成 AI Agent 能用的数据——一个 API 调用将任意 URL 转为干净的 Markdown",
    "desc": "Firecrawl 是 Y Combinator（S22）孵化的 Web 数据 API 平台，定位为\"AI Agent 的数据管道\"。核心能力：一个 API 调用就能把任意 URL 转换为干净的、LLM 可直接使用的 Markdown 或结构化数据；支持大规模爬取、搜索和与 Web 交互。技术亮点包括智能 JS 渲染（处理 SPA/动态内容）、反爬绕过、自动分块和结构化提取。已完成 $1,450 万 A 轮融资（Nexus Venture Partners 领投，总融资 $1,620 万），是 AI 爬虫赛道商业化最成功的项目之一。16.5 万 stars 的体量使其成为 AI 数据基础设施的事实标准之一。与 Playwright/Puppeteer 等通用爬虫的区别：Firecrawl 专注为 LLM 优化的输出——Markdown 格式、干净文本、结构化 JSON。",
    "field": "",
-   "total": 216323,
+   "total": 228371,
    "first": "2026-08-11",
-   "last": "2026-12-04",
-   "count": 16,
+   "last": "2027-01-02",
+   "count": 17,
    "records": [
     {
      "date": "2026-08-11",
@@ -45765,6 +46243,16 @@
      "id": "daily:2026-12-04",
      "total": 216323,
      "today": 966
+    },
+    {
+     "date": "2027-01-02",
+     "rank": 3,
+     "rank_label": "#3",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 228371,
+     "today": 909
     }
    ],
    "src": "archive"
@@ -47003,10 +47491,10 @@
    "tagline": "一条命令找出你的硬件能跑哪些 LLM——本地模型选型终端利器",
    "desc": "llmfit 是 Rust 编写的终端工具，自动检测你的 RAM、CPU、GPU，对数百个模型与提供方按质量、速度、适配度、上下文四个维度打分，告诉你哪些模型在你的机器上「真的能跑好」。支持多 GPU、MoE 架构、动态量化选择与速度估算，并对接 Ollama、llama.cpp、MLX、Docker Model Runner、LM Studio 等本地运行时。默认交互式 TUI，也有经典 CLI 模式；1.0 版本引入「基准测试与分享」机制：在本机实测 tok/s 后可直接从 TUI 提 PR 回馈项目，同款硬件的用户就能看到带 ✓ 的实测数据而非估算值。安装覆盖 scoop/Homebrew/MacPorts/uv/Docker 全平台。与 HuggingFace 按显存筛模型相比，它更进一步给出「能不能跑好」的综合评分。",
    "field": "",
-   "total": 40744,
+   "total": 42482,
    "first": "2026-08-18",
-   "last": "2026-12-15",
-   "count": 4,
+   "last": "2027-01-02",
+   "count": 5,
    "records": [
     {
      "date": "2026-08-18",
@@ -47047,6 +47535,16 @@
      "id": "daily:2026-12-15",
      "total": 40744,
      "today": 547
+    },
+    {
+     "date": "2027-01-02",
+     "rank": 5,
+     "rank_label": "#5",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 42482,
+     "today": 45
     }
    ],
    "src": "archive"
@@ -47990,10 +48488,10 @@
    "tagline": "给真正工程师的 AI Agent 技能集——直接来自 Matt Pocock 的 .agents 目录",
    "desc": "这是 TypeScript 教育领域知名人物 Matt Pocock（Total TypeScript 创始人）公开的日常 AI 编程技能集，核心理念是\"做真正的工程，而不是 vibe coding\"。项目针对 AI 编程助手的四大痛点提供解决方案：Agent 没做对（用 grill-me / grill-with-docs 深度对齐需求）、Agent 太啰嗦（构建共享语言 CONTEXT.md 减少沟通噪音）、代码不能用（TDD 红绿重构循环）、代码变泥球（improve-codebase-architecture 定期扫描架构）。技能分为用户调用（grill-me、to-spec、implement 等）和模型自动调用（tdd、diagnosing-bugs、code-review 等）两类，设计哲学强调小、可改、可组合。支持通过 npx skills@latest add 一键安装到 Claude Code、Codex 等。",
    "field": "",
-   "total": 360834,
+   "total": 364863,
    "first": "2026-07-16",
-   "last": "2026-12-30",
-   "count": 36,
+   "last": "2027-01-02",
+   "count": 37,
    "records": [
     {
      "date": "2026-07-16",
@@ -48354,6 +48852,16 @@
      "id": "daily:2026-12-30",
      "total": 360834,
      "today": 1134
+    },
+    {
+     "date": "2027-01-02",
+     "rank": 2,
+     "rank_label": "#2",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 364863,
+     "today": 1051
     }
    ],
    "src": "archive"
@@ -51822,6 +52330,32 @@
      "id": "daily:2026-12-26",
      "total": 3804,
      "today": 281
+    }
+   ],
+   "src": "archive"
+  },
+  "OpenBMB/MiniCPM-o": {
+   "repo": "OpenBMB/MiniCPM-o",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "lang": "Python",
+   "cat": "A-AI机器学习 › 多模态模型 › 端侧部署",
+   "tagline": "\"看、听、说，边思考边行动\"的端侧多模态 LLM（MiniCPM 系列 omni 版）。",
+   "desc": "OpenBMB 的端侧多模态大模型（2024-01-29 创建，Python，Apache-2.0）：官方描述\"看、听、说，同时思考与行动\"，覆盖视觉、语音与交互的 omni 能力，主打在消费设备上运行。总星 28,379。2027-01-02 首登本刊日榜——2024 年的老项目在端侧多模态回潮中重新进入视野。",
+   "field": "",
+   "total": 28379,
+   "first": "2027-01-02",
+   "last": "2027-01-02",
+   "count": 1,
+   "records": [
+    {
+     "date": "2027-01-02",
+     "rank": 6,
+     "rank_label": "#6",
+     "type": "daily",
+     "period": "2027-01-02",
+     "id": "daily:2027-01-02",
+     "total": 28379,
+     "today": 362
     }
    ],
    "src": "archive"
